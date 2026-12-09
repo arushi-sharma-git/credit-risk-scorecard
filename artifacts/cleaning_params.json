@@ -1,0 +1,170 @@
+{
+  "dropped_high_missing_cols": [],
+  "winsor_bounds": {
+    "loan_amnt": [
+      1600.0,
+      35000.0
+    ],
+    "installment": [
+      55.38,
+      1217.07
+    ],
+    "annual_inc": [
+      18000.0,
+      244000.0
+    ],
+    "dti": [
+      1.98,
+      34.63
+    ],
+    "delinq_2yrs": [
+      0.0,
+      4.0
+    ],
+    "inq_last_6mths": [
+      0.0,
+      4.0
+    ],
+    "mths_since_last_delinq": [
+      2.0,
+      80.0
+    ],
+    "mths_since_last_record": [
+      10.0,
+      118.0
+    ],
+    "open_acc": [
+      3.0,
+      26.0
+    ],
+    "pub_rec": [
+      0.0,
+      2.0
+    ],
+    "revol_bal": [
+      430.6100000000001,
+      77588.24000000022
+    ],
+    "revol_util": [
+      3.2,
+      97.6
+    ],
+    "total_acc": [
+      6.0,
+      59.0
+    ],
+    "mort_acc": [
+      0.0,
+      8.0
+    ],
+    "pub_rec_bankruptcies": [
+      0.0,
+      1.0
+    ],
+    "credit_history_months": [
+      49.0,
+      469.0
+    ],
+    "loan_to_income": [
+      0.02631578947368421,
+      0.44855526757643605
+    ],
+    "installment_to_income": [
+      0.010728920000000001,
+      0.18566426302975667
+    ]
+  },
+  "kept_categories": {
+    "home_ownership": [
+      "MORTGAGE",
+      "OWN",
+      "RENT"
+    ],
+    "verification_status": [
+      "Not Verified",
+      "Source Verified",
+      "Verified"
+    ],
+    "purpose": [
+      "car",
+      "credit_card",
+      "debt_consolidation",
+      "home_improvement",
+      "major_purchase",
+      "medical",
+      "moving",
+      "other",
+      "small_business",
+      "vacation"
+    ],
+    "addr_state": [
+      "AL",
+      "AR",
+      "AZ",
+      "CA",
+      "CO",
+      "CT",
+      "FL",
+      "GA",
+      "HI",
+      "IL",
+      "IN",
+      "KS",
+      "KY",
+      "LA",
+      "MA",
+      "MD",
+      "MI",
+      "MN",
+      "MO",
+      "NC",
+      "NJ",
+      "NM",
+      "NV",
+      "NY",
+      "OH",
+      "OK",
+      "OR",
+      "PA",
+      "SC",
+      "TN",
+      "TX",
+      "UT",
+      "VA",
+      "WA",
+      "WI"
+    ],
+    "application_type": [
+      "Individual"
+    ]
+  },
+  "feature_columns": [
+    "loan_amnt",
+    "installment",
+    "emp_length",
+    "home_ownership",
+    "annual_inc",
+    "verification_status",
+    "purpose",
+    "addr_state",
+    "dti",
+    "delinq_2yrs",
+    "inq_last_6mths",
+    "mths_since_last_delinq",
+    "mths_since_last_record",
+    "open_acc",
+    "pub_rec",
+    "revol_bal",
+    "revol_util",
+    "total_acc",
+    "application_type",
+    "mort_acc",
+    "pub_rec_bankruptcies",
+    "emp_length_missing",
+    "credit_history_months",
+    "loan_to_income",
+    "installment_to_income"
+  ],
+  "include_lc_grade": false,
+  "include_fico": false
+}

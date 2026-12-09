@@ -1,0 +1,166 @@
+{
+  "limitation_note": "Lending Club public loan data contains NO protected demographic attributes (such as race, gender, age, or national origin). This analysis uses available application proxies (addr_state, income bands, and credit-history length bands) at an illustrative 70% overall approval cutoff. Proxies are imperfect and cannot establish or rule out fair-lending compliance; results are strictly illustrative.",
+  "has_protected_attributes": false,
+  "target_approval_rate": 0.7,
+  "score_cutoff": 538.7,
+  "dimensions": {
+    "addr_state_top10": [
+      {
+        "group": "OTHER_STATES",
+        "count": 92770,
+        "approval_rate": 0.6998,
+        "observed_bad_rate": 0.1912,
+        "adverse_impact_ratio": 0.9514,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "CA",
+        "count": 32801,
+        "approval_rate": 0.7085,
+        "observed_bad_rate": 0.2047,
+        "adverse_impact_ratio": 0.9633,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "TX",
+        "count": 19986,
+        "approval_rate": 0.7337,
+        "observed_bad_rate": 0.1989,
+        "adverse_impact_ratio": 0.9975,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "NY",
+        "count": 18705,
+        "approval_rate": 0.6859,
+        "observed_bad_rate": 0.2198,
+        "adverse_impact_ratio": 0.9325,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "FL",
+        "count": 17595,
+        "approval_rate": 0.673,
+        "observed_bad_rate": 0.2195,
+        "adverse_impact_ratio": 0.9149,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "OTHER",
+        "count": 10953,
+        "approval_rate": 0.6774,
+        "observed_bad_rate": 0.1765,
+        "adverse_impact_ratio": 0.921,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "IL",
+        "count": 8998,
+        "approval_rate": 0.691,
+        "observed_bad_rate": 0.1839,
+        "adverse_impact_ratio": 0.9395,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "NJ",
+        "count": 8145,
+        "approval_rate": 0.7355,
+        "observed_bad_rate": 0.2096,
+        "adverse_impact_ratio": 1.0,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "OH",
+        "count": 7781,
+        "approval_rate": 0.6799,
+        "observed_bad_rate": 0.2051,
+        "adverse_impact_ratio": 0.9243,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "GA",
+        "count": 7505,
+        "approval_rate": 0.7237,
+        "observed_bad_rate": 0.1839,
+        "adverse_impact_ratio": 0.9838,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "PA",
+        "count": 7122,
+        "approval_rate": 0.675,
+        "observed_bad_rate": 0.2039,
+        "adverse_impact_ratio": 0.9176,
+        "below_80_pct_rule": false
+      }
+    ],
+    "income_band": [
+      {
+        "group": "$40k-$65k",
+        "count": 76964,
+        "approval_rate": 0.645,
+        "observed_bad_rate": 0.2086,
+        "adverse_impact_ratio": 0.6703,
+        "below_80_pct_rule": true
+      },
+      {
+        "group": "$65k-$100k",
+        "count": 66903,
+        "approval_rate": 0.8434,
+        "observed_bad_rate": 0.1781,
+        "adverse_impact_ratio": 0.8765,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "<$40k",
+        "count": 44550,
+        "approval_rate": 0.321,
+        "observed_bad_rate": 0.2618,
+        "adverse_impact_ratio": 0.3336,
+        "below_80_pct_rule": true
+      },
+      {
+        "group": ">$100k",
+        "count": 43944,
+        "approval_rate": 0.9623,
+        "observed_bad_rate": 0.1476,
+        "adverse_impact_ratio": 1.0,
+        "below_80_pct_rule": false
+      }
+    ],
+    "credit_history_band": [
+      {
+        "group": "12-20 yrs",
+        "count": 98770,
+        "approval_rate": 0.7356,
+        "observed_bad_rate": 0.1906,
+        "adverse_impact_ratio": 0.9156,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "20+ yrs",
+        "count": 59655,
+        "approval_rate": 0.8034,
+        "observed_bad_rate": 0.1778,
+        "adverse_impact_ratio": 1.0,
+        "below_80_pct_rule": false
+      },
+      {
+        "group": "7-12 yrs",
+        "count": 56827,
+        "approval_rate": 0.6073,
+        "observed_bad_rate": 0.2201,
+        "adverse_impact_ratio": 0.756,
+        "below_80_pct_rule": true
+      },
+      {
+        "group": "<7 yrs",
+        "count": 17109,
+        "approval_rate": 0.4422,
+        "observed_bad_rate": 0.2444,
+        "adverse_impact_ratio": 0.5504,
+        "below_80_pct_rule": true
+      }
+    ]
+  }
+}

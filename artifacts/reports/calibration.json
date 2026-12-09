@@ -1,0 +1,552 @@
+{
+  "scorecard": {
+    "chosen_method": "isotonic",
+    "valid_before": {
+      "brier": 0.123959,
+      "log_loss": 0.409934,
+      "calibration_intercept": 0.1209,
+      "calibration_slope": 0.9635,
+      "reliability_bins": [
+        {
+          "bin": 1,
+          "count": 28303,
+          "mean_predicted_pd": 0.057504,
+          "observed_bad_rate": 0.063138
+        },
+        {
+          "bin": 2,
+          "count": 28303,
+          "mean_predicted_pd": 0.074832,
+          "observed_bad_rate": 0.084903
+        },
+        {
+          "bin": 3,
+          "count": 28302,
+          "mean_predicted_pd": 0.087123,
+          "observed_bad_rate": 0.102608
+        },
+        {
+          "bin": 4,
+          "count": 28303,
+          "mean_predicted_pd": 0.098791,
+          "observed_bad_rate": 0.12564
+        },
+        {
+          "bin": 5,
+          "count": 28302,
+          "mean_predicted_pd": 0.110655,
+          "observed_bad_rate": 0.135609
+        },
+        {
+          "bin": 6,
+          "count": 28303,
+          "mean_predicted_pd": 0.123636,
+          "observed_bad_rate": 0.151397
+        },
+        {
+          "bin": 7,
+          "count": 28302,
+          "mean_predicted_pd": 0.138514,
+          "observed_bad_rate": 0.168186
+        },
+        {
+          "bin": 8,
+          "count": 28303,
+          "mean_predicted_pd": 0.157011,
+          "observed_bad_rate": 0.187259
+        },
+        {
+          "bin": 9,
+          "count": 28302,
+          "mean_predicted_pd": 0.183031,
+          "observed_bad_rate": 0.211045
+        },
+        {
+          "bin": 10,
+          "count": 28303,
+          "mean_predicted_pd": 0.239151,
+          "observed_bad_rate": 0.258842
+        }
+      ]
+    },
+    "valid_after": {
+      "brier": 0.123351,
+      "log_loss": 0.407409,
+      "calibration_intercept": 0.0007,
+      "calibration_slope": 1.0004,
+      "reliability_bins": [
+        {
+          "bin": 1,
+          "count": 28303,
+          "mean_predicted_pd": 0.06305,
+          "observed_bad_rate": 0.062962
+        },
+        {
+          "bin": 2,
+          "count": 28303,
+          "mean_predicted_pd": 0.084511,
+          "observed_bad_rate": 0.085009
+        },
+        {
+          "bin": 3,
+          "count": 28302,
+          "mean_predicted_pd": 0.102928,
+          "observed_bad_rate": 0.102148
+        },
+        {
+          "bin": 4,
+          "count": 28303,
+          "mean_predicted_pd": 0.124063,
+          "observed_bad_rate": 0.125322
+        },
+        {
+          "bin": 5,
+          "count": 28302,
+          "mean_predicted_pd": 0.136933,
+          "observed_bad_rate": 0.135891
+        },
+        {
+          "bin": 6,
+          "count": 28303,
+          "mean_predicted_pd": 0.151215,
+          "observed_bad_rate": 0.151609
+        },
+        {
+          "bin": 7,
+          "count": 28302,
+          "mean_predicted_pd": 0.168139,
+          "observed_bad_rate": 0.16755
+        },
+        {
+          "bin": 8,
+          "count": 28303,
+          "mean_predicted_pd": 0.187253,
+          "observed_bad_rate": 0.188107
+        },
+        {
+          "bin": 9,
+          "count": 28302,
+          "mean_predicted_pd": 0.211255,
+          "observed_bad_rate": 0.20995
+        },
+        {
+          "bin": 10,
+          "count": 28303,
+          "mean_predicted_pd": 0.259281,
+          "observed_bad_rate": 0.260078
+        }
+      ]
+    },
+    "test_before": {
+      "brier": 0.159251,
+      "log_loss": 0.501775,
+      "calibration_intercept": 0.71,
+      "calibration_slope": 1.0711,
+      "reliability_bins": [
+        {
+          "bin": 1,
+          "count": 23237,
+          "mean_predicted_pd": 0.056281,
+          "observed_bad_rate": 0.080819
+        },
+        {
+          "bin": 2,
+          "count": 23236,
+          "mean_predicted_pd": 0.073703,
+          "observed_bad_rate": 0.115553
+        },
+        {
+          "bin": 3,
+          "count": 23236,
+          "mean_predicted_pd": 0.085835,
+          "observed_bad_rate": 0.140472
+        },
+        {
+          "bin": 4,
+          "count": 23236,
+          "mean_predicted_pd": 0.097031,
+          "observed_bad_rate": 0.159709
+        },
+        {
+          "bin": 5,
+          "count": 23236,
+          "mean_predicted_pd": 0.108513,
+          "observed_bad_rate": 0.179678
+        },
+        {
+          "bin": 6,
+          "count": 23236,
+          "mean_predicted_pd": 0.120964,
+          "observed_bad_rate": 0.201584
+        },
+        {
+          "bin": 7,
+          "count": 23236,
+          "mean_predicted_pd": 0.135247,
+          "observed_bad_rate": 0.223145
+        },
+        {
+          "bin": 8,
+          "count": 23236,
+          "mean_predicted_pd": 0.153025,
+          "observed_bad_rate": 0.252582
+        },
+        {
+          "bin": 9,
+          "count": 23236,
+          "mean_predicted_pd": 0.178025,
+          "observed_bad_rate": 0.282923
+        },
+        {
+          "bin": 10,
+          "count": 23236,
+          "mean_predicted_pd": 0.233229,
+          "observed_bad_rate": 0.348382
+        }
+      ]
+    },
+    "test_after": {
+      "brier": 0.156217,
+      "log_loss": 0.489558,
+      "calibration_intercept": 0.523,
+      "calibration_slope": 1.082,
+      "reliability_bins": [
+        {
+          "bin": 1,
+          "count": 23237,
+          "mean_predicted_pd": 0.061441,
+          "observed_bad_rate": 0.081379
+        },
+        {
+          "bin": 2,
+          "count": 23236,
+          "mean_predicted_pd": 0.083205,
+          "observed_bad_rate": 0.112412
+        },
+        {
+          "bin": 3,
+          "count": 23236,
+          "mean_predicted_pd": 0.100591,
+          "observed_bad_rate": 0.14314
+        },
+        {
+          "bin": 4,
+          "count": 23236,
+          "mean_predicted_pd": 0.120887,
+          "observed_bad_rate": 0.1644
+        },
+        {
+          "bin": 5,
+          "count": 23236,
+          "mean_predicted_pd": 0.135339,
+          "observed_bad_rate": 0.172792
+        },
+        {
+          "bin": 6,
+          "count": 23236,
+          "mean_predicted_pd": 0.147309,
+          "observed_bad_rate": 0.206232
+        },
+        {
+          "bin": 7,
+          "count": 23236,
+          "mean_predicted_pd": 0.165586,
+          "observed_bad_rate": 0.220606
+        },
+        {
+          "bin": 8,
+          "count": 23236,
+          "mean_predicted_pd": 0.182325,
+          "observed_bad_rate": 0.253486
+        },
+        {
+          "bin": 9,
+          "count": 23236,
+          "mean_predicted_pd": 0.207488,
+          "observed_bad_rate": 0.282278
+        },
+        {
+          "bin": 10,
+          "count": 23236,
+          "mean_predicted_pd": 0.254393,
+          "observed_bad_rate": 0.348124
+        }
+      ]
+    }
+  },
+  "challenger": {
+    "chosen_method": "isotonic",
+    "valid_before": {
+      "brier": 0.121549,
+      "log_loss": 0.400126,
+      "calibration_intercept": 0.1149,
+      "calibration_slope": 0.9736,
+      "reliability_bins": [
+        {
+          "bin": 1,
+          "count": 28303,
+          "mean_predicted_pd": 0.038861,
+          "observed_bad_rate": 0.041374
+        },
+        {
+          "bin": 2,
+          "count": 28303,
+          "mean_predicted_pd": 0.062192,
+          "observed_bad_rate": 0.071229
+        },
+        {
+          "bin": 3,
+          "count": 28302,
+          "mean_predicted_pd": 0.078626,
+          "observed_bad_rate": 0.089252
+        },
+        {
+          "bin": 4,
+          "count": 28303,
+          "mean_predicted_pd": 0.093843,
+          "observed_bad_rate": 0.109352
+        },
+        {
+          "bin": 5,
+          "count": 28302,
+          "mean_predicted_pd": 0.109322,
+          "observed_bad_rate": 0.134584
+        },
+        {
+          "bin": 6,
+          "count": 28303,
+          "mean_predicted_pd": 0.125999,
+          "observed_bad_rate": 0.15115
+        },
+        {
+          "bin": 7,
+          "count": 28302,
+          "mean_predicted_pd": 0.144934,
+          "observed_bad_rate": 0.16808
+        },
+        {
+          "bin": 8,
+          "count": 28303,
+          "mean_predicted_pd": 0.168337,
+          "observed_bad_rate": 0.197612
+        },
+        {
+          "bin": 9,
+          "count": 28302,
+          "mean_predicted_pd": 0.201988,
+          "observed_bad_rate": 0.228959
+        },
+        {
+          "bin": 10,
+          "count": 28303,
+          "mean_predicted_pd": 0.279711,
+          "observed_bad_rate": 0.297036
+        }
+      ]
+    },
+    "valid_after": {
+      "brier": 0.121047,
+      "log_loss": 0.398157,
+      "calibration_intercept": 0.0013,
+      "calibration_slope": 1.0009,
+      "reliability_bins": [
+        {
+          "bin": 1,
+          "count": 28303,
+          "mean_predicted_pd": 0.041166,
+          "observed_bad_rate": 0.041056
+        },
+        {
+          "bin": 2,
+          "count": 28303,
+          "mean_predicted_pd": 0.071001,
+          "observed_bad_rate": 0.070841
+        },
+        {
+          "bin": 3,
+          "count": 28302,
+          "mean_predicted_pd": 0.088708,
+          "observed_bad_rate": 0.088828
+        },
+        {
+          "bin": 4,
+          "count": 28303,
+          "mean_predicted_pd": 0.110251,
+          "observed_bad_rate": 0.110554
+        },
+        {
+          "bin": 5,
+          "count": 28302,
+          "mean_predicted_pd": 0.133539,
+          "observed_bad_rate": 0.133206
+        },
+        {
+          "bin": 6,
+          "count": 28303,
+          "mean_predicted_pd": 0.151236,
+          "observed_bad_rate": 0.151998
+        },
+        {
+          "bin": 7,
+          "count": 28302,
+          "mean_predicted_pd": 0.16887,
+          "observed_bad_rate": 0.168469
+        },
+        {
+          "bin": 8,
+          "count": 28303,
+          "mean_predicted_pd": 0.197133,
+          "observed_bad_rate": 0.197294
+        },
+        {
+          "bin": 9,
+          "count": 28302,
+          "mean_predicted_pd": 0.229503,
+          "observed_bad_rate": 0.228747
+        },
+        {
+          "bin": 10,
+          "count": 28303,
+          "mean_predicted_pd": 0.297221,
+          "observed_bad_rate": 0.297636
+        }
+      ]
+    },
+    "test_before": {
+      "brier": 0.155022,
+      "log_loss": 0.486554,
+      "calibration_intercept": 0.6006,
+      "calibration_slope": 1.0365,
+      "reliability_bins": [
+        {
+          "bin": 1,
+          "count": 23237,
+          "mean_predicted_pd": 0.038402,
+          "observed_bad_rate": 0.054224
+        },
+        {
+          "bin": 2,
+          "count": 23236,
+          "mean_predicted_pd": 0.062035,
+          "observed_bad_rate": 0.093217
+        },
+        {
+          "bin": 3,
+          "count": 23236,
+          "mean_predicted_pd": 0.078529,
+          "observed_bad_rate": 0.12089
+        },
+        {
+          "bin": 4,
+          "count": 23236,
+          "mean_predicted_pd": 0.093547,
+          "observed_bad_rate": 0.150628
+        },
+        {
+          "bin": 5,
+          "count": 23236,
+          "mean_predicted_pd": 0.108846,
+          "observed_bad_rate": 0.175891
+        },
+        {
+          "bin": 6,
+          "count": 23236,
+          "mean_predicted_pd": 0.125274,
+          "observed_bad_rate": 0.202401
+        },
+        {
+          "bin": 7,
+          "count": 23236,
+          "mean_predicted_pd": 0.144074,
+          "observed_bad_rate": 0.22973
+        },
+        {
+          "bin": 8,
+          "count": 23236,
+          "mean_predicted_pd": 0.167217,
+          "observed_bad_rate": 0.259898
+        },
+        {
+          "bin": 9,
+          "count": 23236,
+          "mean_predicted_pd": 0.200248,
+          "observed_bad_rate": 0.306808
+        },
+        {
+          "bin": 10,
+          "count": 23236,
+          "mean_predicted_pd": 0.280175,
+          "observed_bad_rate": 0.39116
+        }
+      ]
+    },
+    "test_after": {
+      "brier": 0.152486,
+      "log_loss": 0.476863,
+      "calibration_intercept": 0.4563,
+      "calibration_slope": 1.0514,
+      "reliability_bins": [
+        {
+          "bin": 1,
+          "count": 23237,
+          "mean_predicted_pd": 0.040571,
+          "observed_bad_rate": 0.054525
+        },
+        {
+          "bin": 2,
+          "count": 23236,
+          "mean_predicted_pd": 0.070828,
+          "observed_bad_rate": 0.092012
+        },
+        {
+          "bin": 3,
+          "count": 23236,
+          "mean_predicted_pd": 0.08853,
+          "observed_bad_rate": 0.120847
+        },
+        {
+          "bin": 4,
+          "count": 23236,
+          "mean_predicted_pd": 0.109836,
+          "observed_bad_rate": 0.151403
+        },
+        {
+          "bin": 5,
+          "count": 23236,
+          "mean_predicted_pd": 0.132856,
+          "observed_bad_rate": 0.176622
+        },
+        {
+          "bin": 6,
+          "count": 23236,
+          "mean_predicted_pd": 0.150462,
+          "observed_bad_rate": 0.201971
+        },
+        {
+          "bin": 7,
+          "count": 23236,
+          "mean_predicted_pd": 0.168109,
+          "observed_bad_rate": 0.230074
+        },
+        {
+          "bin": 8,
+          "count": 23236,
+          "mean_predicted_pd": 0.195698,
+          "observed_bad_rate": 0.261017
+        },
+        {
+          "bin": 9,
+          "count": 23236,
+          "mean_predicted_pd": 0.228033,
+          "observed_bad_rate": 0.304657
+        },
+        {
+          "bin": 10,
+          "count": 23236,
+          "mean_predicted_pd": 0.297393,
+          "observed_bad_rate": 0.39172
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "target_summary": {
+    "total_rows": 2260701,
+    "resolved_rows": 1348099,
+    "dropped_unresolved_rows": 912602,
+    "bad_count": 269360,
+    "good_count": 1078739,
+    "bad_rate": 0.199807,
+    "status_counts": {
+      "Fully Paid": 1076751,
+      "Current": 878317,
+      "Charged Off": 268559,
+      "Late (31-120 days)": 21467,
+      "In Grace Period": 8436,
+      "Late (16-30 days)": 4349,
+      "Does not meet the credit policy. Status:Fully Paid": 1988,
+      "Does not meet the credit policy. Status:Charged Off": 761,
+      "Default": 40,
+      "Missing": 33
+    }
+  },
+  "splits": {
+    "train": {
+      "name": "train",
+      "rows": 306462,
+      "bad_count": 40596,
+      "good_count": 265866,
+      "bad_rate": 0.132467,
+      "min_date": "2012-01-01",
+      "max_date": "2014-12-01"
+    },
+    "valid": {
+      "name": "valid",
+      "rows": 283026,
+      "bad_count": 42132,
+      "good_count": 240894,
+      "bad_rate": 0.148863,
+      "min_date": "2015-01-01",
+      "max_date": "2015-12-01"
+    },
+    "test": {
+      "name": "test",
+      "rows": 232361,
+      "bad_count": 46120,
+      "good_count": 186241,
+      "bad_rate": 0.198484,
+      "min_date": "2016-01-01",
+      "max_date": "2016-12-01"
+    }
+  },
+  "scorecard": {
+    "train": {
+      "auc": 0.632649,
+      "gini": 0.265299,
+      "ks": 0.192541,
+      "ks_at_score": 542.05,
+      "brier": 0.111999,
+      "log_loss": 0.378408
+    },
+    "valid": {
+      "auc": 0.628356,
+      "gini": 0.256712,
+      "ks": 0.185049,
+      "ks_at_score": 543.77,
+      "brier": 0.123959,
+      "log_loss": 0.409934
+    },
+    "test": {
+      "auc": 0.638813,
+      "gini": 0.277626,
+      "ks": 0.201195,
+      "ks_at_score": 544.29,
+      "brier": 0.159251,
+      "log_loss": 0.501775
+    }
+  },
+  "challenger": {
+    "train": {
+      "auc": 0.686013,
+      "gini": 0.372027,
+      "ks": 0.268941,
+      "ks_at_score": 541.39,
+      "brier": 0.10889,
+      "log_loss": 0.365621
+    },
+    "valid": {
+      "auc": 0.665695,
+      "gini": 0.33139,
+      "ks": 0.237851,
+      "ks_at_score": 543.11,
+      "brier": 0.121549,
+      "log_loss": 0.400126
+    },
+    "test": {
+      "auc": 0.674834,
+      "gini": 0.349669,
+      "ks": 0.251337,
+      "ks_at_score": 542.65,
+      "brier": 0.155022,
+      "log_loss": 0.486554
+    }
+  },
+  "challenger_unconstrained": {
+    "train": {
+      "auc": 0.755487,
+      "gini": 0.510974,
+      "ks": 0.371756,
+      "ks_at_score": 0.15,
+      "brier": 0.103293,
+      "log_loss": 0.345327
+    },
+    "valid": {
+      "auc": 0.685442,
+      "gini": 0.370884,
+      "ks": 0.268883,
+      "ks_at_score": 0.12,
+      "brier": 0.120422,
+      "log_loss": 0.395894
+    },
+    "test": {
+      "auc": 0.69162,
+      "gini": 0.383239,
+      "ks": 0.278174,
+      "ks_at_score": 0.12,
+      "brier": 0.153522,
+      "log_loss": 0.481811
+    }
+  },
+  "ablations": {
+    "with_fico": {
+      "include_fico": true,
+      "include_lc_grade": false,
+      "scorecard_features": [
+        "fico_avg",
+        "annual_inc",
+        "installment_to_income",
+        "dti",
+        "home_ownership",
+        "mort_acc",
+        "revol_util",
+        "credit_history_months",
+        "inq_last_6mths",
+        "purpose"
+      ],
+      "scorecard": {
+        "valid": {
+          "auc": 0.65186,
+          "gini": 0.30372,
+          "ks": 0.218311,
+          "ks_at_score": 542.68,
+          "brier": 0.122487,
+          "log_loss": 0.403496
+        },
+        "test": {
+          "auc": 0.65896,
+          "gini": 0.31792,
+          "ks": 0.226571,
+          "ks_at_score": 543.36,
+          "brier": 0.156736,
+          "log_loss": 0.492012
+        }
+      },
+      "challenger": {
+        "valid": {
+          "auc": 0.67496,
+          "gini": 0.349919,
+          "ks": 0.252965,
+          "ks_at_score": 542.83,
+          "brier": 0.120851,
+          "log_loss": 0.39703
+        },
+        "test": {
+          "auc": 0.682382,
+          "gini": 0.364764,
+          "ks": 0.264145,
+          "ks_at_score": 542.38,
+          "brier": 0.153624,
+          "log_loss": 0.481531
+        }
+      }
+    },
+    "with_lc_grade": {
+      "include_fico": false,
+      "include_lc_grade": true,
+      "scorecard_features": [
+        "sub_grade",
+        "annual_inc",
+        "installment_to_income",
+        "dti",
+        "home_ownership",
+        "mort_acc",
+        "revol_util",
+        "credit_history_months",
+        "inq_last_6mths",
+        "purpose"
+      ],
+      "scorecard": {
+        "valid": {
+          "auc": 0.682398,
+          "gini": 0.364796,
+          "ks": 0.268774,
+          "ks_at_score": 543.15,
+          "brier": 0.120603,
+          "log_loss": 0.395798
+        },
+        "test": {
+          "auc": 0.684728,
+          "gini": 0.369457,
+          "ks": 0.268718,
+          "ks_at_score": 541.39,
+          "brier": 0.153941,
+          "log_loss": 0.481926
+        }
+      },
+      "challenger": {
+        "valid": {
+          "auc": 0.69309,
+          "gini": 0.386181,
+          "ks": 0.282954,
+          "ks_at_score": 543.75,
+          "brier": 0.119681,
+          "log_loss": 0.39269
+        },
+        "test": {
+          "auc": 0.696576,
+          "gini": 0.393153,
+          "ks": 0.286165,
+          "ks_at_score": 543.39,
+          "brier": 0.152269,
+          "log_loss": 0.47713
+        }
+      }
+    }
+  },
+  "decile_lift": {
+    "scorecard": [
+      {
+        "decile": 1,
+        "count": 23237,
+        "bad_count": 8096,
+        "bad_rate": 0.34841,
+        "avg_pd": 0.233227,
+        "lift": 1.7554,
+        "cum_bad_capture": 0.175542
+      },
+      {
+        "decile": 2,
+        "count": 23236,
+        "bad_count": 6573,
+        "bad_rate": 0.28288,
+        "avg_pd": 0.178024,
+        "lift": 1.4252,
+        "cum_bad_capture": 0.318062
+      },
+      {
+        "decile": 3,
+        "count": 23236,
+        "bad_count": 5869,
+        "bad_rate": 0.252582,
+        "avg_pd": 0.153025,
+        "lift": 1.2726,
+        "cum_bad_capture": 0.445317
+      },
+      {
+        "decile": 4,
+        "count": 23236,
+        "bad_count": 5185,
+        "bad_rate": 0.223145,
+        "avg_pd": 0.135246,
+        "lift": 1.1242,
+        "cum_bad_capture": 0.557741
+      },
+      {
+        "decile": 5,
+        "count": 23236,
+        "bad_count": 4684,
+        "bad_rate": 0.201584,
+        "avg_pd": 0.120964,
+        "lift": 1.0156,
+        "cum_bad_capture": 0.659302
+      },
+      {
+        "decile": 6,
+        "count": 23236,
+        "bad_count": 4175,
+        "bad_rate": 0.179678,
+        "avg_pd": 0.108513,
+        "lift": 0.9053,
+        "cum_bad_capture": 0.749827
+      },
+      {
+        "decile": 7,
+        "count": 23236,
+        "bad_count": 3711,
+        "bad_rate": 0.159709,
+        "avg_pd": 0.09703,
+        "lift": 0.8046,
+        "cum_bad_capture": 0.830291
+      },
+      {
+        "decile": 8,
+        "count": 23236,
+        "bad_count": 3263,
+        "bad_rate": 0.140429,
+        "avg_pd": 0.085835,
+        "lift": 0.7075,
+        "cum_bad_capture": 0.901041
+      },
+      {
+        "decile": 9,
+        "count": 23236,
+        "bad_count": 2686,
+        "bad_rate": 0.115596,
+        "avg_pd": 0.073703,
+        "lift": 0.5824,
+        "cum_bad_capture": 0.95928
+      },
+      {
+        "decile": 10,
+        "count": 23236,
+        "bad_count": 1878,
+        "bad_rate": 0.080823,
+        "avg_pd": 0.056281,
+        "lift": 0.4072,
+        "cum_bad_capture": 1.0
+      }
+    ],
+    "challenger": [
+      {
+        "decile": 1,
+        "count": 23237,
+        "bad_count": 9090,
+        "bad_rate": 0.391186,
+        "avg_pd": 0.280173,
+        "lift": 1.9709,
+        "cum_bad_capture": 0.197095
+      },
+      {
+        "decile": 2,
+        "count": 23236,
+        "bad_count": 7129,
+        "bad_rate": 0.306808,
+        "avg_pd": 0.200247,
+        "lift": 1.5458,
+        "cum_bad_capture": 0.35167
+      },
+      {
+        "decile": 3,
+        "count": 23236,
+        "bad_count": 6038,
+        "bad_rate": 0.259855,
+        "avg_pd": 0.167216,
+        "lift": 1.3092,
+        "cum_bad_capture": 0.482589
+      },
+      {
+        "decile": 4,
+        "count": 23236,
+        "bad_count": 5338,
+        "bad_rate": 0.22973,
+        "avg_pd": 0.144073,
+        "lift": 1.1574,
+        "cum_bad_capture": 0.59833
+      },
+      {
+        "decile": 5,
+        "count": 23236,
+        "bad_count": 4704,
+        "bad_rate": 0.202444,
+        "avg_pd": 0.125273,
+        "lift": 1.02,
+        "cum_bad_capture": 0.700325
+      },
+      {
+        "decile": 6,
+        "count": 23236,
+        "bad_count": 4086,
+        "bad_rate": 0.175848,
+        "avg_pd": 0.108846,
+        "lift": 0.886,
+        "cum_bad_capture": 0.78892
+      },
+      {
+        "decile": 7,
+        "count": 23236,
+        "bad_count": 3500,
+        "bad_rate": 0.150628,
+        "avg_pd": 0.093546,
+        "lift": 0.7589,
+        "cum_bad_capture": 0.864809
+      },
+      {
+        "decile": 8,
+        "count": 23236,
+        "bad_count": 2809,
+        "bad_rate": 0.12089,
+        "avg_pd": 0.078529,
+        "lift": 0.6091,
+        "cum_bad_capture": 0.925716
+      },
+      {
+        "decile": 9,
+        "count": 23236,
+        "bad_count": 2166,
+        "bad_rate": 0.093217,
+        "avg_pd": 0.062035,
+        "lift": 0.4696,
+        "cum_bad_capture": 0.97268
+      },
+      {
+        "decile": 10,
+        "count": 23236,
+        "bad_count": 1260,
+        "bad_rate": 0.054226,
+        "avg_pd": 0.038402,
+        "lift": 0.2732,
+        "cum_bad_capture": 1.0
+      }
+    ]
+  }
+}

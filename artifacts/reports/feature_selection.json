@@ -1,0 +1,177 @@
+[
+  {
+    "variable": "annual_inc",
+    "iv": 0.087057,
+    "suspicious_iv": false,
+    "status": "kept",
+    "reason": "Passed IV, correlation, and VIF checks"
+  },
+  {
+    "variable": "installment_to_income",
+    "iv": 0.066534,
+    "suspicious_iv": false,
+    "status": "kept",
+    "reason": "Passed IV, correlation, and VIF checks"
+  },
+  {
+    "variable": "dti",
+    "iv": 0.047442,
+    "suspicious_iv": false,
+    "status": "kept",
+    "reason": "Passed IV, correlation, and VIF checks"
+  },
+  {
+    "variable": "loan_to_income",
+    "iv": 0.043926,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "Correlation |r|=0.966 > 0.7 with 'installment_to_income' (lower IV: 0.0439 vs 0.0665)"
+  },
+  {
+    "variable": "home_ownership",
+    "iv": 0.039003,
+    "suspicious_iv": false,
+    "status": "kept",
+    "reason": "Passed IV, correlation, and VIF checks"
+  },
+  {
+    "variable": "mort_acc",
+    "iv": 0.037668,
+    "suspicious_iv": false,
+    "status": "kept",
+    "reason": "Passed IV, correlation, and VIF checks"
+  },
+  {
+    "variable": "revol_util",
+    "iv": 0.020993,
+    "suspicious_iv": false,
+    "status": "kept",
+    "reason": "Passed IV, correlation, and VIF checks"
+  },
+  {
+    "variable": "credit_history_months",
+    "iv": 0.02053,
+    "suspicious_iv": false,
+    "status": "kept",
+    "reason": "Passed IV, correlation, and VIF checks"
+  },
+  {
+    "variable": "inq_last_6mths",
+    "iv": 0.020234,
+    "suspicious_iv": false,
+    "status": "kept",
+    "reason": "Passed IV, correlation, and VIF checks"
+  },
+  {
+    "variable": "purpose",
+    "iv": 0.020166,
+    "suspicious_iv": false,
+    "status": "kept",
+    "reason": "Passed IV, correlation, and VIF checks"
+  },
+  {
+    "variable": "revol_bal",
+    "iv": 0.017868,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0179) below iv_min (0.02)"
+  },
+  {
+    "variable": "emp_length",
+    "iv": 0.017281,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0173) below iv_min (0.02)"
+  },
+  {
+    "variable": "addr_state",
+    "iv": 0.013065,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0131) below iv_min (0.02)"
+  },
+  {
+    "variable": "total_acc",
+    "iv": 0.009636,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0096) below iv_min (0.02)"
+  },
+  {
+    "variable": "verification_status",
+    "iv": 0.009213,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0092) below iv_min (0.02)"
+  },
+  {
+    "variable": "loan_amnt",
+    "iv": 0.007879,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0079) below iv_min (0.02)"
+  },
+  {
+    "variable": "mths_since_last_record",
+    "iv": 0.002549,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0025) below iv_min (0.02)"
+  },
+  {
+    "variable": "delinq_2yrs",
+    "iv": 0.001105,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0011) below iv_min (0.02)"
+  },
+  {
+    "variable": "mths_since_last_delinq",
+    "iv": 0.001095,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0011) below iv_min (0.02)"
+  },
+  {
+    "variable": "installment",
+    "iv": 0.000477,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0005) below iv_min (0.02)"
+  },
+  {
+    "variable": "open_acc",
+    "iv": 0.000176,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0002) below iv_min (0.02)"
+  },
+  {
+    "variable": "application_type",
+    "iv": 0.0,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0000) below iv_min (0.02)"
+  },
+  {
+    "variable": "emp_length_missing",
+    "iv": 0.0,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0000) below iv_min (0.02)"
+  },
+  {
+    "variable": "pub_rec",
+    "iv": 0.0,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0000) below iv_min (0.02)"
+  },
+  {
+    "variable": "pub_rec_bankruptcies",
+    "iv": 0.0,
+    "suspicious_iv": false,
+    "status": "dropped",
+    "reason": "IV (0.0000) below iv_min (0.02)"
+  }
+]

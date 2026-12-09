@@ -1,0 +1,57 @@
+{
+  "model_version": "1.0.0",
+  "training_date": "2026-12-09T13:47:27Z",
+  "train_years": [
+    2012,
+    2013,
+    2014
+  ],
+  "valid_years": [
+    2015
+  ],
+  "test_years": [
+    2016
+  ],
+  "term_filter": 36,
+  "sample_sizes": {
+    "train": 306462,
+    "valid": 283026,
+    "test": 232361
+  },
+  "headline_metrics": {
+    "scorecard_test": {
+      "auc": 0.638813,
+      "gini": 0.277626,
+      "ks": 0.201195,
+      "ks_at_score": 544.29,
+      "brier": 0.159251,
+      "log_loss": 0.501775
+    },
+    "challenger_test": {
+      "auc": 0.674834,
+      "gini": 0.349669,
+      "ks": 0.251337,
+      "ks_at_score": 542.65,
+      "brier": 0.155022,
+      "log_loss": 0.486554
+    }
+  },
+  "variables": [
+    "annual_inc",
+    "installment_to_income",
+    "dti",
+    "home_ownership",
+    "mort_acc",
+    "revol_util",
+    "credit_history_months",
+    "inq_last_6mths",
+    "purpose"
+  ],
+  "scaling": {
+    "base_score": 600.0,
+    "base_odds": 50.0,
+    "pdo": 20.0,
+    "factor": 28.85390082,
+    "offset": 487.1228762
+  }
+}

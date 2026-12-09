@@ -1,0 +1,99 @@
+[
+  {
+    "step": "target_resolution_filter",
+    "columns": [
+      "loan_status"
+    ],
+    "rows_affected": 912602,
+    "reason": "Keep resolved statuses only (bad rate=19.9807%); drop Current/Late/Grace/Issued loans"
+  },
+  {
+    "step": "deduplicate_id",
+    "columns": [
+      "id"
+    ],
+    "rows_affected": 0,
+    "reason": "Remove duplicate loan ids keeping first occurrence"
+  },
+  {
+    "step": "filter_term_and_drop_constant",
+    "columns": [
+      "term"
+    ],
+    "rows_affected": 324893,
+    "reason": "Keep only 36-month loans to prevent maturity bias; drop constant term column"
+  },
+  {
+    "step": "stateless_parsing_and_engineering",
+    "columns": [
+      "int_rate",
+      "revol_util",
+      "emp_length",
+      "emp_length_missing",
+      "credit_history_months",
+      "loan_to_income",
+      "installment_to_income"
+    ],
+    "rows_affected": 1023206,
+    "reason": "Cast percent/text fields, parse dates, derive financial ratios"
+  },
+  {
+    "step": "drop_leakage_text_and_disabled_ablations",
+    "columns": [
+      "earliest_cr_line",
+      "fico_range_high",
+      "fico_range_low",
+      "grade",
+      "id",
+      "int_rate",
+      "issue_d",
+      "loan_status",
+      "sub_grade"
+    ],
+    "rows_affected": 0,
+    "reason": "Exclude post-origination leakage, identifiers, high-cardinality text, raw date strings, and disabled ablation features"
+  },
+  {
+    "step": "drop_high_missing_columns",
+    "columns": [],
+    "rows_affected": 0,
+    "reason": "Drop columns with missing rate > 0.60 on train (exempting meaningful-missingness fields)"
+  },
+  {
+    "step": "fit_winsorization_bounds",
+    "columns": [
+      "loan_amnt",
+      "installment",
+      "annual_inc",
+      "dti",
+      "delinq_2yrs",
+      "inq_last_6mths",
+      "mths_since_last_delinq",
+      "mths_since_last_record",
+      "open_acc",
+      "pub_rec",
+      "revol_bal",
+      "revol_util",
+      "total_acc",
+      "mort_acc",
+      "pub_rec_bankruptcies",
+      "credit_history_months",
+      "loan_to_income",
+      "installment_to_income"
+    ],
+    "rows_affected": 75147,
+    "reason": "Clip numeric outliers at train 1% / 99% percentiles"
+  },
+  {
+    "step": "fit_rare_category_merge",
+    "columns": [
+      "home_ownership",
+      "verification_status",
+      "purpose",
+      "addr_state",
+      "application_type"
+    ],
+    "rows_affected": 0,
+    "reason": "Merge categories below 0.50% (and ANY/NONE) into OTHER based on train frequencies"
+  }
+]

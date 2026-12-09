@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "credit-scorecard"
+version = "1.0.0"
+description = "End-to-End Credit Risk Scorecard & Challenger Modeling (Lending Club)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "scipy>=1.13.0",
+    "scikit-learn>=1.5.0",
+    "statsmodels>=0.14.2",
+    "lightgbm>=4.5.0",
+    "shap>=0.46.0",
+    "pyarrow>=17.0.0",
+    "pydantic>=2.7.0",
+    "pyyaml>=6.0.1",
+    "joblib>=1.4.0",
+    "matplotlib>=3.9.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests", "api/tests"]
+addopts = "-v"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E501"]

@@ -1,0 +1,1217 @@
+{
+  "raw_path": "C:\\Users\\Alok kumar sharma\\OneDrive\\Desktop\\arushi\\fico\\credit-scorecard\\data\\raw\\accepted_2007_to_2018Q4.csv",
+  "total_rows": 2260701,
+  "total_columns": 151,
+  "estimated_memory_mb": 3134.31,
+  "duplicate_id_count": 0,
+  "non_null_id_count": 2260701,
+  "loan_status_counts": {
+    "Fully Paid": 1076751,
+    "Charged Off": 268559,
+    "Current": 878317,
+    "Late (31-120 days)": 21467,
+    "In Grace Period": 8436,
+    "Late (16-30 days)": 4349,
+    "Default": 40,
+    "Missing": 33,
+    "Does not meet the credit policy. Status:Fully Paid": 1988,
+    "Does not meet the credit policy. Status:Charged Off": 761
+  },
+  "target_summary": {
+    "resolved_rows": 1348099,
+    "bad_count": 269360,
+    "good_count": 1078739,
+    "bad_rate": 0.199807
+  },
+  "high_missing_columns_count": 42,
+  "high_missing_columns": [
+    {
+      "column": "member_id",
+      "missing_rate": 1.0
+    },
+    {
+      "column": "orig_projected_additional_accrued_interest",
+      "missing_rate": 0.9962
+    },
+    {
+      "column": "hardship_reason",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "hardship_payoff_balance_amount",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "hardship_last_payment_amount",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "payment_plan_start_date",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "hardship_type",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "hardship_status",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "hardship_start_date",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "deferral_term",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "hardship_amount",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "hardship_dpd",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "hardship_loan_status",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "hardship_length",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "hardship_end_date",
+      "missing_rate": 0.9952
+    },
+    {
+      "column": "settlement_status",
+      "missing_rate": 0.9849
+    },
+    {
+      "column": "debt_settlement_flag_date",
+      "missing_rate": 0.9849
+    },
+    {
+      "column": "settlement_term",
+      "missing_rate": 0.9849
+    },
+    {
+      "column": "settlement_percentage",
+      "missing_rate": 0.9849
+    },
+    {
+      "column": "settlement_date",
+      "missing_rate": 0.9849
+    },
+    {
+      "column": "settlement_amount",
+      "missing_rate": 0.9849
+    },
+    {
+      "column": "sec_app_mths_since_last_major_derog",
+      "missing_rate": 0.9841
+    },
+    {
+      "column": "sec_app_revol_util",
+      "missing_rate": 0.953
+    },
+    {
+      "column": "revol_bal_joint",
+      "missing_rate": 0.9522
+    },
+    {
+      "column": "sec_app_inq_last_6mths",
+      "missing_rate": 0.9522
+    },
+    {
+      "column": "sec_app_num_rev_accts",
+      "missing_rate": 0.9522
+    },
+    {
+      "column": "sec_app_open_acc",
+      "missing_rate": 0.9522
+    },
+    {
+      "column": "sec_app_earliest_cr_line",
+      "missing_rate": 0.9522
+    },
+    {
+      "column": "sec_app_fico_range_high",
+      "missing_rate": 0.9522
+    },
+    {
+      "column": "sec_app_mort_acc",
+      "missing_rate": 0.9522
+    },
+    {
+      "column": "sec_app_open_act_il",
+      "missing_rate": 0.9522
+    },
+    {
+      "column": "sec_app_fico_range_low",
+      "missing_rate": 0.9522
+    },
+    {
+      "column": "sec_app_collections_12_mths_ex_med",
+      "missing_rate": 0.9522
+    },
+    {
+      "column": "sec_app_chargeoff_within_12_mths",
+      "missing_rate": 0.9522
+    },
+    {
+      "column": "verification_status_joint",
+      "missing_rate": 0.9488
+    },
+    {
+      "column": "dti_joint",
+      "missing_rate": 0.9466
+    },
+    {
+      "column": "annual_inc_joint",
+      "missing_rate": 0.9466
+    },
+    {
+      "column": "desc",
+      "missing_rate": 0.9442
+    },
+    {
+      "column": "mths_since_last_record",
+      "missing_rate": 0.8411
+    },
+    {
+      "column": "mths_since_recent_bc_dlq",
+      "missing_rate": 0.7701
+    },
+    {
+      "column": "mths_since_last_major_derog",
+      "missing_rate": 0.7431
+    },
+    {
+      "column": "mths_since_recent_revol_delinq",
+      "missing_rate": 0.6725
+    }
+  ],
+  "missing_rate_per_column": {
+    "member_id": 1.0,
+    "orig_projected_additional_accrued_interest": 0.9962,
+    "hardship_reason": 0.9952,
+    "hardship_payoff_balance_amount": 0.9952,
+    "hardship_last_payment_amount": 0.9952,
+    "payment_plan_start_date": 0.9952,
+    "hardship_type": 0.9952,
+    "hardship_status": 0.9952,
+    "hardship_start_date": 0.9952,
+    "deferral_term": 0.9952,
+    "hardship_amount": 0.9952,
+    "hardship_dpd": 0.9952,
+    "hardship_loan_status": 0.9952,
+    "hardship_length": 0.9952,
+    "hardship_end_date": 0.9952,
+    "settlement_status": 0.9849,
+    "debt_settlement_flag_date": 0.9849,
+    "settlement_term": 0.9849,
+    "settlement_percentage": 0.9849,
+    "settlement_date": 0.9849,
+    "settlement_amount": 0.9849,
+    "sec_app_mths_since_last_major_derog": 0.9841,
+    "sec_app_revol_util": 0.953,
+    "revol_bal_joint": 0.9522,
+    "sec_app_inq_last_6mths": 0.9522,
+    "sec_app_num_rev_accts": 0.9522,
+    "sec_app_open_acc": 0.9522,
+    "sec_app_earliest_cr_line": 0.9522,
+    "sec_app_fico_range_high": 0.9522,
+    "sec_app_mort_acc": 0.9522,
+    "sec_app_open_act_il": 0.9522,
+    "sec_app_fico_range_low": 0.9522,
+    "sec_app_collections_12_mths_ex_med": 0.9522,
+    "sec_app_chargeoff_within_12_mths": 0.9522,
+    "verification_status_joint": 0.9488,
+    "dti_joint": 0.9466,
+    "annual_inc_joint": 0.9466,
+    "desc": 0.9442,
+    "mths_since_last_record": 0.8411,
+    "mths_since_recent_bc_dlq": 0.7701,
+    "mths_since_last_major_derog": 0.7431,
+    "mths_since_recent_revol_delinq": 0.6725,
+    "next_pymnt_d": 0.5951,
+    "mths_since_last_delinq": 0.5125,
+    "il_util": 0.4728,
+    "mths_since_rcnt_il": 0.4025,
+    "all_util": 0.3832,
+    "open_acc_6m": 0.3831,
+    "inq_last_12m": 0.3831,
+    "total_cu_tl": 0.3831,
+    "open_il_24m": 0.3831,
+    "max_bal_bc": 0.3831,
+    "open_act_il": 0.3831,
+    "open_il_12m": 0.3831,
+    "open_rv_24m": 0.3831,
+    "total_bal_il": 0.3831,
+    "inq_fi": 0.3831,
+    "open_rv_12m": 0.3831,
+    "mths_since_recent_inq": 0.1307,
+    "emp_title": 0.0739,
+    "num_tl_120dpd_2m": 0.068,
+    "emp_length": 0.065,
+    "mo_sin_old_il_acct": 0.0615,
+    "bc_util": 0.0337,
+    "percent_bc_gt_75": 0.0334,
+    "bc_open_to_buy": 0.0332,
+    "mths_since_recent_bc": 0.0325,
+    "pct_tl_nvr_dlq": 0.0312,
+    "avg_cur_bal": 0.0311,
+    "mo_sin_rcnt_rev_tl_op": 0.0311,
+    "num_rev_accts": 0.0311,
+    "mo_sin_old_rev_tl_op": 0.0311,
+    "num_op_rev_tl": 0.0311,
+    "num_il_tl": 0.0311,
+    "num_tl_op_past_12m": 0.0311,
+    "tot_coll_amt": 0.0311,
+    "num_actv_rev_tl": 0.0311,
+    "total_rev_hi_lim": 0.0311,
+    "tot_cur_bal": 0.0311,
+    "num_tl_30dpd": 0.0311,
+    "num_actv_bc_tl": 0.0311,
+    "num_accts_ever_120_pd": 0.0311,
+    "num_rev_tl_bal_gt_0": 0.0311,
+    "mo_sin_rcnt_tl": 0.0311,
+    "num_tl_90g_dpd_24m": 0.0311,
+    "tot_hi_cred_lim": 0.0311,
+    "total_il_high_credit_limit": 0.0311,
+    "num_bc_tl": 0.0311,
+    "num_bc_sats": 0.0259,
+    "num_sats": 0.0259,
+    "mort_acc": 0.0221,
+    "total_bal_ex_mort": 0.0221,
+    "total_bc_limit": 0.0221,
+    "acc_open_past_24mths": 0.0221,
+    "title": 0.0103,
+    "last_pymnt_d": 0.0011,
+    "revol_util": 0.0008,
+    "dti": 0.0008,
+    "pub_rec_bankruptcies": 0.0006,
+    "chargeoff_within_12_mths": 0.0001,
+    "collections_12_mths_ex_med": 0.0001,
+    "tax_liens": 0.0001,
+    "last_credit_pull_d": 0.0,
+    "inq_last_6mths": 0.0,
+    "delinq_amnt": 0.0,
+    "total_acc": 0.0,
+    "open_acc": 0.0,
+    "earliest_cr_line": 0.0,
+    "pub_rec": 0.0,
+    "delinq_2yrs": 0.0,
+    "acc_now_delinq": 0.0,
+    "annual_inc": 0.0,
+    "zip_code": 0.0,
+    "loan_amnt": 0.0,
+    "funded_amnt": 0.0,
+    "term": 0.0,
+    "funded_amnt_inv": 0.0,
+    "int_rate": 0.0,
+    "verification_status": 0.0,
+    "out_prncp": 0.0,
+    "purpose": 0.0,
+    "pymnt_plan": 0.0,
+    "loan_status": 0.0,
+    "issue_d": 0.0,
+    "grade": 0.0,
+    "home_ownership": 0.0,
+    "url": 0.0,
+    "installment": 0.0,
+    "sub_grade": 0.0,
+    "revol_bal": 0.0,
+    "policy_code": 0.0,
+    "application_type": 0.0,
+    "last_pymnt_amnt": 0.0,
+    "last_fico_range_low": 0.0,
+    "addr_state": 0.0,
+    "collection_recovery_fee": 0.0,
+    "initial_list_status": 0.0,
+    "last_fico_range_high": 0.0,
+    "fico_range_low": 0.0,
+    "fico_range_high": 0.0,
+    "out_prncp_inv": 0.0,
+    "total_pymnt_inv": 0.0,
+    "total_pymnt": 0.0,
+    "total_rec_prncp": 0.0,
+    "recoveries": 0.0,
+    "total_rec_late_fee": 0.0,
+    "total_rec_int": 0.0,
+    "disbursement_method": 0.0,
+    "hardship_flag": 0.0,
+    "debt_settlement_flag": 0.0,
+    "id": 0.0
+  },
+  "object_numeric_candidates": {
+    "term": [
+      " 36 months",
+      " 36 months",
+      " 60 months"
+    ]
+  },
+  "leakage_candidates": [
+    "collection_recovery_fee",
+    "debt_settlement_flag",
+    "debt_settlement_flag_date",
+    "funded_amnt",
+    "funded_amnt_inv",
+    "hardship_amount",
+    "hardship_dpd",
+    "hardship_end_date",
+    "hardship_flag",
+    "hardship_last_payment_amount",
+    "hardship_length",
+    "hardship_loan_status",
+    "hardship_payoff_balance_amount",
+    "hardship_reason",
+    "hardship_start_date",
+    "hardship_status",
+    "hardship_type",
+    "id",
+    "last_credit_pull_d",
+    "last_fico_range_high",
+    "last_fico_range_low",
+    "last_pymnt_amnt",
+    "last_pymnt_d",
+    "loan_status",
+    "member_id",
+    "next_pymnt_d",
+    "out_prncp",
+    "out_prncp_inv",
+    "policy_code",
+    "pymnt_plan",
+    "recoveries",
+    "settlement_amount",
+    "settlement_date",
+    "settlement_percentage",
+    "settlement_status",
+    "settlement_term",
+    "total_pymnt",
+    "total_pymnt_inv",
+    "total_rec_int",
+    "total_rec_late_fee",
+    "total_rec_prncp",
+    "url"
+  ],
+  "structural_breaks": [
+    {
+      "column": "desc",
+      "min_rate_in_split": 0.0001,
+      "max_rate_in_split": 0.6136
+    },
+    {
+      "column": "tot_coll_amt",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "tot_cur_bal",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "open_acc_6m",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9999
+    },
+    {
+      "column": "open_act_il",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9999
+    },
+    {
+      "column": "open_il_12m",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9999
+    },
+    {
+      "column": "open_il_24m",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9999
+    },
+    {
+      "column": "mths_since_rcnt_il",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9729
+    },
+    {
+      "column": "total_bal_il",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9999
+    },
+    {
+      "column": "il_util",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.8678
+    },
+    {
+      "column": "open_rv_12m",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9999
+    },
+    {
+      "column": "open_rv_24m",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9999
+    },
+    {
+      "column": "max_bal_bc",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9999
+    },
+    {
+      "column": "all_util",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9998
+    },
+    {
+      "column": "total_rev_hi_lim",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "inq_fi",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9999
+    },
+    {
+      "column": "total_cu_tl",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9999
+    },
+    {
+      "column": "inq_last_12m",
+      "min_rate_in_split": 0.0,
+      "max_rate_in_split": 0.9999
+    },
+    {
+      "column": "avg_cur_bal",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "mo_sin_old_il_acct",
+      "min_rate_in_split": 0.4581,
+      "max_rate_in_split": 0.9731
+    },
+    {
+      "column": "mo_sin_old_rev_tl_op",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "mo_sin_rcnt_rev_tl_op",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "mo_sin_rcnt_tl",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "num_accts_ever_120_pd",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "num_actv_bc_tl",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "num_actv_rev_tl",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "num_bc_tl",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "num_il_tl",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "num_op_rev_tl",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "num_rev_accts",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "num_rev_tl_bal_gt_0",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "num_tl_120dpd_2m",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 0.9981
+    },
+    {
+      "column": "num_tl_30dpd",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "num_tl_90g_dpd_24m",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "num_tl_op_past_12m",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "pct_tl_nvr_dlq",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "tot_hi_cred_lim",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    },
+    {
+      "column": "total_il_high_credit_limit",
+      "min_rate_in_split": 0.4802,
+      "max_rate_in_split": 1.0
+    }
+  ],
+  "additional_candidate_columns": [
+    {
+      "column": "initial_list_status",
+      "min_non_null_rate": 1.0,
+      "dtype": "str"
+    },
+    {
+      "column": "collections_12_mths_ex_med",
+      "min_non_null_rate": 1.0,
+      "dtype": "float64"
+    },
+    {
+      "column": "acc_now_delinq",
+      "min_non_null_rate": 1.0,
+      "dtype": "float64"
+    },
+    {
+      "column": "tot_coll_amt",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "tot_cur_bal",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "total_rev_hi_lim",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "acc_open_past_24mths",
+      "min_non_null_rate": 0.8596,
+      "dtype": "float64"
+    },
+    {
+      "column": "avg_cur_bal",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "bc_open_to_buy",
+      "min_non_null_rate": 0.8497,
+      "dtype": "float64"
+    },
+    {
+      "column": "bc_util",
+      "min_non_null_rate": 0.8492,
+      "dtype": "float64"
+    },
+    {
+      "column": "chargeoff_within_12_mths",
+      "min_non_null_rate": 1.0,
+      "dtype": "float64"
+    },
+    {
+      "column": "delinq_amnt",
+      "min_non_null_rate": 1.0,
+      "dtype": "float64"
+    },
+    {
+      "column": "mo_sin_old_il_acct",
+      "min_non_null_rate": 0.4581,
+      "dtype": "float64"
+    },
+    {
+      "column": "mo_sin_old_rev_tl_op",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "mo_sin_rcnt_rev_tl_op",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "mo_sin_rcnt_tl",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "mths_since_recent_bc",
+      "min_non_null_rate": 0.8511,
+      "dtype": "float64"
+    },
+    {
+      "column": "mths_since_recent_inq",
+      "min_non_null_rate": 0.751,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_accts_ever_120_pd",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_actv_bc_tl",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_actv_rev_tl",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_bc_sats",
+      "min_non_null_rate": 0.6992,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_bc_tl",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_il_tl",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_op_rev_tl",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_rev_accts",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_rev_tl_bal_gt_0",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_sats",
+      "min_non_null_rate": 0.6992,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_tl_120dpd_2m",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_tl_30dpd",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_tl_90g_dpd_24m",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "num_tl_op_past_12m",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "pct_tl_nvr_dlq",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "percent_bc_gt_75",
+      "min_non_null_rate": 0.8497,
+      "dtype": "float64"
+    },
+    {
+      "column": "tax_liens",
+      "min_non_null_rate": 1.0,
+      "dtype": "float64"
+    },
+    {
+      "column": "tot_hi_cred_lim",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "total_bal_ex_mort",
+      "min_non_null_rate": 0.8596,
+      "dtype": "float64"
+    },
+    {
+      "column": "total_bc_limit",
+      "min_non_null_rate": 0.8596,
+      "dtype": "float64"
+    },
+    {
+      "column": "total_il_high_credit_limit",
+      "min_non_null_rate": 0.4802,
+      "dtype": "float64"
+    },
+    {
+      "column": "disbursement_method",
+      "min_non_null_rate": 1.0,
+      "dtype": "str"
+    }
+  ],
+  "candidate_whitelist_availability": {
+    "loan_amnt": {
+      "2007": 1.0,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "installment": {
+      "2007": 1.0,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "emp_length": {
+      "2007": 1.0,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 0.9718,
+      "2011": 0.9651,
+      "2012": 0.9639,
+      "2013": 0.9558,
+      "2014": 0.949,
+      "2015": 0.9434,
+      "2016": 0.9351,
+      "2017": 0.9282,
+      "2018": 0.9152
+    },
+    "home_ownership": {
+      "2007": 1.0,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "annual_inc": {
+      "2007": 0.9934,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "verification_status": {
+      "2007": 1.0,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "purpose": {
+      "2007": 1.0,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "addr_state": {
+      "2007": 1.0,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "dti": {
+      "2007": 1.0,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 0.9999,
+      "2017": 0.9988,
+      "2018": 0.9977
+    },
+    "delinq_2yrs": {
+      "2007": 0.9519,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "earliest_cr_line": {
+      "2007": 0.9519,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "inq_last_6mths": {
+      "2007": 0.9519,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "mths_since_last_delinq": {
+      "2007": 0.9353,
+      "2008": 0.6193,
+      "2009": 0.3304,
+      "2010": 0.3572,
+      "2011": 0.3379,
+      "2012": 0.4116,
+      "2013": 0.435,
+      "2014": 0.5082,
+      "2015": 0.5156,
+      "2016": 0.5285,
+      "2017": 0.498,
+      "2018": 0.4414
+    },
+    "mths_since_last_record": {
+      "2007": 0.9303,
+      "2008": 0.3936,
+      "2009": 0.0479,
+      "2010": 0.06,
+      "2011": 0.0526,
+      "2012": 0.0276,
+      "2013": 0.1187,
+      "2014": 0.1762,
+      "2015": 0.1767,
+      "2016": 0.1909,
+      "2017": 0.1718,
+      "2018": 0.1272
+    },
+    "open_acc": {
+      "2007": 0.9519,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "pub_rec": {
+      "2007": 0.9519,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "revol_bal": {
+      "2007": 1.0,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "revol_util": {
+      "2007": 0.9469,
+      "2008": 0.995,
+      "2009": 0.997,
+      "2010": 0.9983,
+      "2011": 0.9996,
+      "2012": 0.9991,
+      "2013": 0.9994,
+      "2014": 0.9995,
+      "2015": 0.9996,
+      "2016": 0.9994,
+      "2017": 0.999,
+      "2018": 0.9988
+    },
+    "total_acc": {
+      "2007": 0.9519,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "mort_acc": {
+      "2007": 0.0,
+      "2008": 0.0,
+      "2009": 0.0,
+      "2010": 0.0,
+      "2011": 0.0,
+      "2012": 0.8596,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "pub_rec_bankruptcies": {
+      "2007": 0.0332,
+      "2008": 0.6745,
+      "2009": 0.9994,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    },
+    "application_type": {
+      "2007": 1.0,
+      "2008": 1.0,
+      "2009": 1.0,
+      "2010": 1.0,
+      "2011": 1.0,
+      "2012": 1.0,
+      "2013": 1.0,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 1.0,
+      "2018": 1.0
+    }
+  },
+  "year_row_counts": {
+    "2007": 603,
+    "2008": 2393,
+    "2009": 5281,
+    "2010": 12537,
+    "2011": 21721,
+    "2012": 53367,
+    "2013": 134814,
+    "2014": 235629,
+    "2015": 421095,
+    "2016": 434407,
+    "2017": 443579,
+    "2018": 495242
+  },
+  "outlier_summary": {
+    "loan_amnt": {
+      "count": 2260668,
+      "min": 500.0,
+      "p01": 1525.0,
+      "median": 12900.0,
+      "p99": 40000.0,
+      "max": 40000.0
+    },
+    "installment": {
+      "count": 2260668,
+      "min": 4.93,
+      "p01": 53.46,
+      "median": 377.99,
+      "p99": 1238.46,
+      "max": 1719.83
+    },
+    "annual_inc": {
+      "count": 2260664,
+      "min": 0.0,
+      "p01": 16800.0,
+      "median": 65000.0,
+      "p99": 270000.0,
+      "max": 110000000.0
+    },
+    "dti": {
+      "count": 2258957,
+      "min": -1.0,
+      "p01": 1.72,
+      "median": 17.84,
+      "p99": 42.71,
+      "max": 999.0
+    },
+    "delinq_2yrs": {
+      "count": 2260639,
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 0.0,
+      "p99": 4.0,
+      "max": 58.0
+    },
+    "inq_last_6mths": {
+      "count": 2260638,
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 0.0,
+      "p99": 4.0,
+      "max": 33.0
+    },
+    "open_acc": {
+      "count": 2260639,
+      "min": 0.0,
+      "p01": 3.0,
+      "median": 11.0,
+      "p99": 30.0,
+      "max": 101.0
+    },
+    "pub_rec": {
+      "count": 2260639,
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 0.0,
+      "p99": 2.0,
+      "max": 86.0
+    },
+    "revol_bal": {
+      "count": 2260668,
+      "min": 0.0,
+      "p01": 126.0,
+      "median": 11324.0,
+      "p99": 97929.98,
+      "max": 2904836.0
+    },
+    "total_acc": {
+      "count": 2260639,
+      "min": 1.0,
+      "p01": 5.0,
+      "median": 22.0,
+      "p99": 60.0,
+      "max": 176.0
+    },
+    "mort_acc": {
+      "count": 2210638,
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 1.0,
+      "p99": 8.0,
+      "max": 94.0
+    },
+    "pub_rec_bankruptcies": {
+      "count": 2259303,
+      "min": 0.0,
+      "p01": 0.0,
+      "median": 0.0,
+      "p99": 1.0,
+      "max": 12.0
+    }
+  }
+}

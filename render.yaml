@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: credit-scorecard-api
+    runtime: docker
+    dockerfilePath: ./api/Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: SCORECARD_CONFIG
+        value: /app/config.yaml
+      - key: SCORECARD_ARTIFACTS_DIR
+        value: /app/artifacts
+      - key: CORS_ORIGINS
+        value: http://localhost:3000,http://localhost:5173
+      - key: CORS_ORIGIN_REGEX
+        value: https://.*\.vercel\.app

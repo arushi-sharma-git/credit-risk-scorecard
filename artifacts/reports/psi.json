@@ -1,0 +1,89 @@
+{
+  "thresholds": {
+    "warn": 0.1,
+    "alert": 0.25,
+    "bins": 10
+  },
+  "items": [
+    {
+      "variable": "score",
+      "type": "score",
+      "psi_valid": 0.010825,
+      "status_valid": "stable",
+      "psi_test": 0.023659,
+      "status_test": "stable"
+    },
+    {
+      "variable": "mort_acc",
+      "type": "numeric",
+      "psi_valid": 0.109606,
+      "status_valid": "warning",
+      "psi_test": 0.122085,
+      "status_test": "warning"
+    },
+    {
+      "variable": "revol_util",
+      "type": "numeric",
+      "psi_valid": 0.024313,
+      "status_valid": "stable",
+      "psi_test": 0.086163,
+      "status_test": "stable"
+    },
+    {
+      "variable": "inq_last_6mths",
+      "type": "numeric",
+      "psi_valid": 0.039143,
+      "status_valid": "stable",
+      "psi_test": 0.034589,
+      "status_test": "stable"
+    },
+    {
+      "variable": "dti",
+      "type": "numeric",
+      "psi_valid": 0.027926,
+      "status_valid": "stable",
+      "psi_test": 0.028574,
+      "status_test": "stable"
+    },
+    {
+      "variable": "purpose",
+      "type": "categorical",
+      "psi_valid": 0.006209,
+      "status_valid": "stable",
+      "psi_test": 0.024291,
+      "status_test": "stable"
+    },
+    {
+      "variable": "installment_to_income",
+      "type": "numeric",
+      "psi_valid": 0.006248,
+      "status_valid": "stable",
+      "psi_test": 0.021093,
+      "status_test": "stable"
+    },
+    {
+      "variable": "annual_inc",
+      "type": "numeric",
+      "psi_valid": 0.004298,
+      "status_valid": "stable",
+      "psi_test": 0.013694,
+      "status_test": "stable"
+    },
+    {
+      "variable": "home_ownership",
+      "type": "categorical",
+      "psi_valid": 0.004023,
+      "status_valid": "stable",
+      "psi_test": 0.010357,
+      "status_test": "stable"
+    },
+    {
+      "variable": "credit_history_months",
+      "type": "numeric",
+      "psi_valid": 0.012107,
+      "status_valid": "stable",
+      "psi_test": 0.008334,
+      "status_test": "stable"
+    }
+  ]
+}

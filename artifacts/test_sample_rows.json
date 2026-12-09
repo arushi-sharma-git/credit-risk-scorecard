@@ -1,0 +1,1682 @@
+[
+  {
+    "input": {
+      "id": "83972202",
+      "loan_amnt": 2000.0,
+      "term": " 36 months",
+      "int_rate": "13.49",
+      "installment": 67.87,
+      "grade": "C",
+      "sub_grade": "C2",
+      "emp_length": "2 years",
+      "home_ownership": "RENT",
+      "annual_inc": 40000.0,
+      "verification_status": "Source Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "other",
+      "addr_state": "OH",
+      "dti": 25.11,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Sep-2010",
+      "fico_range_low": 690.0,
+      "fico_range_high": 694.0,
+      "inq_last_6mths": 1.0,
+      "mths_since_last_delinq": 28.0,
+      "mths_since_last_record": null,
+      "open_acc": 19.0,
+      "pub_rec": 0.0,
+      "revol_bal": 9079.0,
+      "revol_util": "33.9",
+      "total_acc": 24.0,
+      "application_type": "Individual",
+      "mort_acc": 0.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 0
+    },
+    "scorecard_score": 531.1107004652973,
+    "scorecard_pd": 0.17879956011642398,
+    "scorecard_reasons": [
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 14.02
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 12.11
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 8.19
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 6.8
+      }
+    ],
+    "challenger_pd": 0.1798778097641071,
+    "challenger_score": 530.8993092177775,
+    "challenger_reasons": [
+      {
+        "feature": "open_acc",
+        "reason": "Number of open credit accounts",
+        "points_lost": 5.59
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 5.5
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 4.52
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 4.45
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "84333354",
+      "loan_amnt": 9000.0,
+      "term": " 36 months",
+      "int_rate": "13.99",
+      "installment": 307.56,
+      "grade": "C",
+      "sub_grade": "C3",
+      "emp_length": "10+ years",
+      "home_ownership": "MORTGAGE",
+      "annual_inc": 125000.0,
+      "verification_status": "Not Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Charged Off",
+      "purpose": "debt_consolidation",
+      "addr_state": "OH",
+      "dti": 30.21,
+      "delinq_2yrs": 2.0,
+      "earliest_cr_line": "Nov-2005",
+      "fico_range_low": 665.0,
+      "fico_range_high": 669.0,
+      "inq_last_6mths": 2.0,
+      "mths_since_last_delinq": 15.0,
+      "mths_since_last_record": null,
+      "open_acc": 13.0,
+      "pub_rec": 0.0,
+      "revol_bal": 26776.0,
+      "revol_util": "61.0",
+      "total_acc": 32.0,
+      "application_type": "Individual",
+      "mort_acc": 1.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 1
+    },
+    "scorecard_score": 538.1803291633087,
+    "scorecard_pd": 0.14560246989194645,
+    "scorecard_reasons": [
+      {
+        "feature": "inq_last_6mths",
+        "reason": "Recent credit inquiries in past 6 months",
+        "points_lost": 11.67
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 11.12
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 10.98
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 6.73
+      }
+    ],
+    "challenger_pd": 0.12424216863025193,
+    "challenger_score": 543.4704175470058,
+    "challenger_reasons": [
+      {
+        "feature": "inq_last_6mths",
+        "reason": "Recent credit inquiries in past 6 months",
+        "points_lost": 7.31
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 6.07
+      },
+      {
+        "feature": "mths_since_last_delinq",
+        "reason": "Recent delinquency history",
+        "points_lost": 2.47
+      },
+      {
+        "feature": "credit_history_months",
+        "reason": "Short credit history length",
+        "points_lost": 2.46
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "83902589",
+      "loan_amnt": 4200.0,
+      "term": " 36 months",
+      "int_rate": "12.79",
+      "installment": 141.1,
+      "grade": "C",
+      "sub_grade": "C1",
+      "emp_length": "2 years",
+      "home_ownership": "MORTGAGE",
+      "annual_inc": 25000.0,
+      "verification_status": "Source Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Charged Off",
+      "purpose": "medical",
+      "addr_state": "CO",
+      "dti": 25.44,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Dec-2011",
+      "fico_range_low": 680.0,
+      "fico_range_high": 684.0,
+      "inq_last_6mths": 0.0,
+      "mths_since_last_delinq": null,
+      "mths_since_last_record": null,
+      "open_acc": 5.0,
+      "pub_rec": 0.0,
+      "revol_bal": 8948.0,
+      "revol_util": "97.3",
+      "total_acc": 5.0,
+      "application_type": "Individual",
+      "mort_acc": 0.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 1
+    },
+    "scorecard_score": 518.7691911308805,
+    "scorecard_pd": 0.2503441434349688,
+    "scorecard_reasons": [
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 16.74
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 15.99
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 14.02
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 8.19
+      }
+    ],
+    "challenger_pd": 0.272373550481655,
+    "challenger_score": 515.4751036619656,
+    "challenger_reasons": [
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 12.97
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 12.22
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 8.36
+      },
+      {
+        "feature": "credit_history_months",
+        "reason": "Short credit history length",
+        "points_lost": 4.27
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "84040775",
+      "loan_amnt": 4500.0,
+      "term": " 36 months",
+      "int_rate": "11.49",
+      "installment": 148.38,
+      "grade": "B",
+      "sub_grade": "B5",
+      "emp_length": "1 year",
+      "home_ownership": "RENT",
+      "annual_inc": 30000.0,
+      "verification_status": "Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "debt_consolidation",
+      "addr_state": "NE",
+      "dti": 28.0,
+      "delinq_2yrs": 1.0,
+      "earliest_cr_line": "Jun-2012",
+      "fico_range_low": 660.0,
+      "fico_range_high": 664.0,
+      "inq_last_6mths": 0.0,
+      "mths_since_last_delinq": 5.0,
+      "mths_since_last_record": null,
+      "open_acc": 9.0,
+      "pub_rec": 0.0,
+      "revol_bal": 3329.0,
+      "revol_util": "77.4",
+      "total_acc": 10.0,
+      "application_type": "Individual",
+      "mort_acc": 0.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 0
+    },
+    "scorecard_score": 524.0003194490268,
+    "scorecard_pd": 0.2178781150144097,
+    "scorecard_reasons": [
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 13.94
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 13.33
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 10.98
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 6.73
+      }
+    ],
+    "challenger_pd": 0.19706032628760375,
+    "challenger_score": 527.655961174495,
+    "challenger_reasons": [
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 6.94
+      },
+      {
+        "feature": "mths_since_last_delinq",
+        "reason": "Recent delinquency history",
+        "points_lost": 6.24
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 4.67
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 4.67
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "83032689",
+      "loan_amnt": 9800.0,
+      "term": " 36 months",
+      "int_rate": "14.49",
+      "installment": 337.28,
+      "grade": "C",
+      "sub_grade": "C4",
+      "emp_length": "10+ years",
+      "home_ownership": "MORTGAGE",
+      "annual_inc": 48000.0,
+      "verification_status": "Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Charged Off",
+      "purpose": "credit_card",
+      "addr_state": "OH",
+      "dti": 19.83,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "May-2002",
+      "fico_range_low": 670.0,
+      "fico_range_high": 674.0,
+      "inq_last_6mths": 1.0,
+      "mths_since_last_delinq": 28.0,
+      "mths_since_last_record": 35.0,
+      "open_acc": 10.0,
+      "pub_rec": 1.0,
+      "revol_bal": 10781.0,
+      "revol_util": "43.3",
+      "total_acc": 16.0,
+      "application_type": "Individual",
+      "mort_acc": 2.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 1
+    },
+    "scorecard_score": 551.4812953839142,
+    "scorecard_pd": 0.09704544601147487,
+    "scorecard_reasons": [
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 9.99
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 9.85
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 6.45
+      },
+      {
+        "feature": "installment_to_income",
+        "reason": "High monthly payment relative to monthly income",
+        "points_lost": 6.34
+      }
+    ],
+    "challenger_pd": 0.10562308273980396,
+    "challenger_score": 548.7620322155872,
+    "challenger_reasons": [
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 3.68
+      },
+      {
+        "feature": "mths_since_last_record",
+        "reason": "Public record recency",
+        "points_lost": 2.45
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 1.94
+      },
+      {
+        "feature": "inq_last_6mths",
+        "reason": "Recent credit inquiries in past 6 months",
+        "points_lost": 1.56
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "84101628",
+      "loan_amnt": 1500.0,
+      "term": " 36 months",
+      "int_rate": "19.99",
+      "installment": 55.74,
+      "grade": "D",
+      "sub_grade": "D4",
+      "emp_length": "9 years",
+      "home_ownership": "RENT",
+      "annual_inc": 32000.0,
+      "verification_status": "Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "vacation",
+      "addr_state": "WI",
+      "dti": 5.63,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Mar-2006",
+      "fico_range_low": 710.0,
+      "fico_range_high": 714.0,
+      "inq_last_6mths": 2.0,
+      "mths_since_last_delinq": null,
+      "mths_since_last_record": null,
+      "open_acc": 9.0,
+      "pub_rec": 0.0,
+      "revol_bal": 3086.0,
+      "revol_util": "20.6",
+      "total_acc": 10.0,
+      "application_type": "Individual",
+      "mort_acc": 0.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 0
+    },
+    "scorecard_score": 528.9320207518408,
+    "scorecard_pd": 0.1901563565614921,
+    "scorecard_reasons": [
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 14.02
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 13.94
+      },
+      {
+        "feature": "inq_last_6mths",
+        "reason": "Recent credit inquiries in past 6 months",
+        "points_lost": 11.67
+      },
+      {
+        "feature": "home_ownership",
+        "reason": "Housing / home ownership status",
+        "points_lost": 6.17
+      }
+    ],
+    "challenger_pd": 0.09164272909914517,
+    "challenger_score": 553.3062265203328,
+    "challenger_reasons": [
+      {
+        "feature": "inq_last_6mths",
+        "reason": "Recent credit inquiries in past 6 months",
+        "points_lost": 9.06
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 7.08
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 5.49
+      },
+      {
+        "feature": "revol_bal",
+        "reason": "High total revolving balance",
+        "points_lost": 3.34
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "84002700",
+      "loan_amnt": 19625.0,
+      "term": " 36 months",
+      "int_rate": "15.59",
+      "installment": 686.0,
+      "grade": "C",
+      "sub_grade": "C5",
+      "emp_length": "10+ years",
+      "home_ownership": "MORTGAGE",
+      "annual_inc": 45000.0,
+      "verification_status": "Source Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Charged Off",
+      "purpose": "debt_consolidation",
+      "addr_state": "MI",
+      "dti": 18.13,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Jan-2003",
+      "fico_range_low": 665.0,
+      "fico_range_high": 669.0,
+      "inq_last_6mths": 0.0,
+      "mths_since_last_delinq": null,
+      "mths_since_last_record": null,
+      "open_acc": 16.0,
+      "pub_rec": 0.0,
+      "revol_bal": 18534.0,
+      "revol_util": "71.0",
+      "total_acc": 33.0,
+      "application_type": "Individual",
+      "mort_acc": 0.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 1
+    },
+    "scorecard_score": 531.2192816302336,
+    "scorecard_pd": 0.17824768546615619,
+    "scorecard_reasons": [
+      {
+        "feature": "installment_to_income",
+        "reason": "High monthly payment relative to monthly income",
+        "points_lost": 15.67
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 13.33
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 9.85
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 6.73
+      }
+    ],
+    "challenger_pd": 0.17300218533865167,
+    "challenger_score": 532.2647413083562,
+    "challenger_reasons": [
+      {
+        "feature": "installment_to_income",
+        "reason": "High monthly payment relative to monthly income",
+        "points_lost": 9.86
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 5.28
+      },
+      {
+        "feature": "open_acc",
+        "reason": "Number of open credit accounts",
+        "points_lost": 4.62
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 4.49
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "83902702",
+      "loan_amnt": 10000.0,
+      "term": " 36 months",
+      "int_rate": "9.49",
+      "installment": 320.29,
+      "grade": "B",
+      "sub_grade": "B2",
+      "emp_length": null,
+      "home_ownership": "RENT",
+      "annual_inc": 44000.0,
+      "verification_status": "Not Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "debt_consolidation",
+      "addr_state": "SC",
+      "dti": 27.33,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "May-1985",
+      "fico_range_low": 680.0,
+      "fico_range_high": 684.0,
+      "inq_last_6mths": 0.0,
+      "mths_since_last_delinq": null,
+      "mths_since_last_record": 47.0,
+      "open_acc": 8.0,
+      "pub_rec": 2.0,
+      "revol_bal": 393.0,
+      "revol_util": "3.0",
+      "total_acc": 21.0,
+      "application_type": "Individual",
+      "mort_acc": 0.0,
+      "pub_rec_bankruptcies": 1.0,
+      "bad": 0
+    },
+    "scorecard_score": 543.9155866130801,
+    "scorecard_pd": 0.12257317587797906,
+    "scorecard_reasons": [
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 10.98
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 9.85
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 6.73
+      },
+      {
+        "feature": "installment_to_income",
+        "reason": "High monthly payment relative to monthly income",
+        "points_lost": 6.34
+      }
+    ],
+    "challenger_pd": 0.14724025182993433,
+    "challenger_score": 537.8022205948273,
+    "challenger_reasons": [
+      {
+        "feature": "revol_bal",
+        "reason": "High total revolving balance",
+        "points_lost": 15.39
+      },
+      {
+        "feature": "emp_length_missing",
+        "reason": "Employment length not reported",
+        "points_lost": 8.46
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 6.1
+      },
+      {
+        "feature": "home_ownership",
+        "reason": "Housing / home ownership status",
+        "points_lost": 3.94
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "83972805",
+      "loan_amnt": 9600.0,
+      "term": " 36 months",
+      "int_rate": "15.59",
+      "installment": 335.57,
+      "grade": "C",
+      "sub_grade": "C5",
+      "emp_length": "5 years",
+      "home_ownership": "RENT",
+      "annual_inc": 50000.0,
+      "verification_status": "Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "debt_consolidation",
+      "addr_state": "OH",
+      "dti": 24.03,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Dec-2003",
+      "fico_range_low": 670.0,
+      "fico_range_high": 674.0,
+      "inq_last_6mths": 0.0,
+      "mths_since_last_delinq": null,
+      "mths_since_last_record": 66.0,
+      "open_acc": 11.0,
+      "pub_rec": 4.0,
+      "revol_bal": 9804.0,
+      "revol_util": "33.8",
+      "total_acc": 23.0,
+      "application_type": "Individual",
+      "mort_acc": 1.0,
+      "pub_rec_bankruptcies": 4.0,
+      "bad": 0
+    },
+    "scorecard_score": 537.6645883294347,
+    "scorecard_pd": 0.14784018037406427,
+    "scorecard_reasons": [
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 9.85
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 8.19
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 6.8
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 6.73
+      }
+    ],
+    "challenger_pd": 0.13562415927636365,
+    "challenger_score": 540.5637673055385,
+    "challenger_reasons": [
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 4.69
+      },
+      {
+        "feature": "mths_since_last_record",
+        "reason": "Public record recency",
+        "points_lost": 4.25
+      },
+      {
+        "feature": "home_ownership",
+        "reason": "Housing / home ownership status",
+        "points_lost": 3.21
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 3.2
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "84004327",
+      "loan_amnt": 35000.0,
+      "term": " 36 months",
+      "int_rate": "22.39",
+      "installment": 1343.74,
+      "grade": "E",
+      "sub_grade": "E1",
+      "emp_length": "< 1 year",
+      "home_ownership": "MORTGAGE",
+      "annual_inc": 85000.0,
+      "verification_status": "Source Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "debt_consolidation",
+      "addr_state": "TX",
+      "dti": 26.63,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Feb-1998",
+      "fico_range_low": 675.0,
+      "fico_range_high": 679.0,
+      "inq_last_6mths": 0.0,
+      "mths_since_last_delinq": null,
+      "mths_since_last_record": 96.0,
+      "open_acc": 16.0,
+      "pub_rec": 1.0,
+      "revol_bal": 16154.0,
+      "revol_util": "69.3",
+      "total_acc": 27.0,
+      "application_type": "Individual",
+      "mort_acc": 2.0,
+      "pub_rec_bankruptcies": 1.0,
+      "bad": 0
+    },
+    "scorecard_score": 536.0672186028343,
+    "scorecard_pd": 0.15495152756877859,
+    "scorecard_reasons": [
+      {
+        "feature": "installment_to_income",
+        "reason": "High monthly payment relative to monthly income",
+        "points_lost": 15.67
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 13.33
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 10.98
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 6.73
+      }
+    ],
+    "challenger_pd": 0.2899816606378706,
+    "challenger_score": 512.9607687359244,
+    "challenger_reasons": [
+      {
+        "feature": "installment",
+        "reason": "Monthly installment burden",
+        "points_lost": 15.29
+      },
+      {
+        "feature": "installment_to_income",
+        "reason": "High monthly payment relative to monthly income",
+        "points_lost": 10.34
+      },
+      {
+        "feature": "open_acc",
+        "reason": "Number of open credit accounts",
+        "points_lost": 6.99
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 5.32
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "83942321",
+      "loan_amnt": 5000.0,
+      "term": " 36 months",
+      "int_rate": "22.39",
+      "installment": 191.97,
+      "grade": "E",
+      "sub_grade": "E1",
+      "emp_length": "8 years",
+      "home_ownership": "RENT",
+      "annual_inc": 54000.0,
+      "verification_status": "Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Charged Off",
+      "purpose": "other",
+      "addr_state": "NC",
+      "dti": 24.5,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Feb-2005",
+      "fico_range_low": 660.0,
+      "fico_range_high": 664.0,
+      "inq_last_6mths": 0.0,
+      "mths_since_last_delinq": null,
+      "mths_since_last_record": null,
+      "open_acc": 10.0,
+      "pub_rec": 0.0,
+      "revol_bal": 3215.0,
+      "revol_util": "94.6",
+      "total_acc": 16.0,
+      "application_type": "Individual",
+      "mort_acc": 0.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 1
+    },
+    "scorecard_score": 526.3071268896679,
+    "scorecard_pd": 0.2045618623550835,
+    "scorecard_reasons": [
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 16.74
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 14.02
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 8.19
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 7.25
+      }
+    ],
+    "challenger_pd": 0.20624224481766754,
+    "challenger_score": 526.0100544154899,
+    "challenger_reasons": [
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 10.37
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 6.33
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 4.27
+      },
+      {
+        "feature": "revol_bal",
+        "reason": "High total revolving balance",
+        "points_lost": 2.79
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "81573171",
+      "loan_amnt": 10000.0,
+      "term": " 36 months",
+      "int_rate": "9.49",
+      "installment": 320.29,
+      "grade": "B",
+      "sub_grade": "B2",
+      "emp_length": "9 years",
+      "home_ownership": "RENT",
+      "annual_inc": 40000.0,
+      "verification_status": "Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Charged Off",
+      "purpose": "credit_card",
+      "addr_state": "CA",
+      "dti": 9.54,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Apr-2008",
+      "fico_range_low": 700.0,
+      "fico_range_high": 704.0,
+      "inq_last_6mths": 0.0,
+      "mths_since_last_delinq": null,
+      "mths_since_last_record": 104.0,
+      "open_acc": 5.0,
+      "pub_rec": 1.0,
+      "revol_bal": 4690.0,
+      "revol_util": "34.2",
+      "total_acc": 13.0,
+      "application_type": "Individual",
+      "mort_acc": 0.0,
+      "pub_rec_bankruptcies": 1.0,
+      "bad": 1
+    },
+    "scorecard_score": 547.3649709964506,
+    "scorecard_pd": 0.11028513292197815,
+    "scorecard_reasons": [
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 12.11
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 6.8
+      },
+      {
+        "feature": "installment_to_income",
+        "reason": "High monthly payment relative to monthly income",
+        "points_lost": 6.34
+      },
+      {
+        "feature": "home_ownership",
+        "reason": "Housing / home ownership status",
+        "points_lost": 6.17
+      }
+    ],
+    "challenger_pd": 0.08755073264008417,
+    "challenger_score": 554.7539400042385,
+    "challenger_reasons": [
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 6.04
+      },
+      {
+        "feature": "revol_bal",
+        "reason": "High total revolving balance",
+        "points_lost": 4.15
+      },
+      {
+        "feature": "home_ownership",
+        "reason": "Housing / home ownership status",
+        "points_lost": 3.51
+      },
+      {
+        "feature": "mort_acc",
+        "reason": "Absence or low count of mortgage accounts",
+        "points_lost": 1.95
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "83983258",
+      "loan_amnt": 5000.0,
+      "term": " 36 months",
+      "int_rate": "16.99",
+      "installment": 178.24,
+      "grade": "D",
+      "sub_grade": "D1",
+      "emp_length": "10+ years",
+      "home_ownership": "MORTGAGE",
+      "annual_inc": 98000.0,
+      "verification_status": "Not Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "other",
+      "addr_state": "CA",
+      "dti": 13.9,
+      "delinq_2yrs": 1.0,
+      "earliest_cr_line": "May-1990",
+      "fico_range_low": 690.0,
+      "fico_range_high": 694.0,
+      "inq_last_6mths": 0.0,
+      "mths_since_last_delinq": 8.0,
+      "mths_since_last_record": null,
+      "open_acc": 7.0,
+      "pub_rec": 0.0,
+      "revol_bal": 294.0,
+      "revol_util": "3.3",
+      "total_acc": 11.0,
+      "application_type": "Individual",
+      "mort_acc": 1.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 0
+    },
+    "scorecard_score": 565.0532821914617,
+    "scorecard_pd": 0.06292250705876372,
+    "scorecard_reasons": [
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 14.02
+      },
+      {
+        "feature": "mort_acc",
+        "reason": "Absence or low count of mortgage accounts",
+        "points_lost": 3.73
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 2.74
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 2.17
+      }
+    ],
+    "challenger_pd": 0.05984353929458101,
+    "challenger_score": 566.5955454538955,
+    "challenger_reasons": [
+      {
+        "feature": "revol_bal",
+        "reason": "High total revolving balance",
+        "points_lost": 14.4
+      },
+      {
+        "feature": "mths_since_last_delinq",
+        "reason": "Recent delinquency history",
+        "points_lost": 9.23
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 5.43
+      },
+      {
+        "feature": "total_acc",
+        "reason": "Limited total credit accounts",
+        "points_lost": 2.95
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "84393373",
+      "loan_amnt": 5000.0,
+      "term": " 36 months",
+      "int_rate": "15.59",
+      "installment": 174.78,
+      "grade": "C",
+      "sub_grade": "C5",
+      "emp_length": "10+ years",
+      "home_ownership": "RENT",
+      "annual_inc": 59000.0,
+      "verification_status": "Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "medical",
+      "addr_state": "IL",
+      "dti": 3.82,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Dec-2003",
+      "fico_range_low": 670.0,
+      "fico_range_high": 674.0,
+      "inq_last_6mths": 1.0,
+      "mths_since_last_delinq": 51.0,
+      "mths_since_last_record": 51.0,
+      "open_acc": 14.0,
+      "pub_rec": 2.0,
+      "revol_bal": 1260.0,
+      "revol_util": "6.0",
+      "total_acc": 22.0,
+      "application_type": "Individual",
+      "mort_acc": 0.0,
+      "pub_rec_bankruptcies": 2.0,
+      "bad": 0
+    },
+    "scorecard_score": 552.1798731286584,
+    "scorecard_pd": 0.09494450496211385,
+    "scorecard_reasons": [
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 14.02
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 7.25
+      },
+      {
+        "feature": "home_ownership",
+        "reason": "Housing / home ownership status",
+        "points_lost": 6.17
+      },
+      {
+        "feature": "mort_acc",
+        "reason": "Absence or low count of mortgage accounts",
+        "points_lost": 3.73
+      }
+    ],
+    "challenger_pd": 0.10864019698888659,
+    "challenger_score": 547.8518742374844,
+    "challenger_reasons": [
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 9.55
+      },
+      {
+        "feature": "revol_bal",
+        "reason": "High total revolving balance",
+        "points_lost": 6.04
+      },
+      {
+        "feature": "mths_since_last_record",
+        "reason": "Public record recency",
+        "points_lost": 3.21
+      },
+      {
+        "feature": "open_acc",
+        "reason": "Number of open credit accounts",
+        "points_lost": 2.91
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "83990816",
+      "loan_amnt": 10000.0,
+      "term": " 36 months",
+      "int_rate": "17.99",
+      "installment": 361.48,
+      "grade": "D",
+      "sub_grade": "D2",
+      "emp_length": "< 1 year",
+      "home_ownership": "RENT",
+      "annual_inc": 41556.0,
+      "verification_status": "Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "debt_consolidation",
+      "addr_state": "NM",
+      "dti": 32.57,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Oct-2007",
+      "fico_range_low": 665.0,
+      "fico_range_high": 669.0,
+      "inq_last_6mths": 3.0,
+      "mths_since_last_delinq": null,
+      "mths_since_last_record": 40.0,
+      "open_acc": 14.0,
+      "pub_rec": 1.0,
+      "revol_bal": 6191.0,
+      "revol_util": "40.5",
+      "total_acc": 35.0,
+      "application_type": "Individual",
+      "mort_acc": 0.0,
+      "pub_rec_bankruptcies": 1.0,
+      "bad": 0
+    },
+    "scorecard_score": 514.6431625179237,
+    "scorecard_pd": 0.27812518018687005,
+    "scorecard_reasons": [
+      {
+        "feature": "inq_last_6mths",
+        "reason": "Recent credit inquiries in past 6 months",
+        "points_lost": 14.9
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 10.98
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 9.85
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 8.75
+      }
+    ],
+    "challenger_pd": 0.35825300872307525,
+    "challenger_score": 503.943392329133,
+    "challenger_reasons": [
+      {
+        "feature": "inq_last_6mths",
+        "reason": "Recent credit inquiries in past 6 months",
+        "points_lost": 9.53
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 6.04
+      },
+      {
+        "feature": "open_acc",
+        "reason": "Number of open credit accounts",
+        "points_lost": 5.32
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 5.29
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "81556889",
+      "loan_amnt": 21000.0,
+      "term": " 36 months",
+      "int_rate": "16.29",
+      "installment": 741.31,
+      "grade": "D",
+      "sub_grade": "D1",
+      "emp_length": "5 years",
+      "home_ownership": "MORTGAGE",
+      "annual_inc": 120000.0,
+      "verification_status": "Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "renewable_energy",
+      "addr_state": "OH",
+      "dti": 17.26,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Feb-1995",
+      "fico_range_low": 705.0,
+      "fico_range_high": 709.0,
+      "inq_last_6mths": 1.0,
+      "mths_since_last_delinq": 72.0,
+      "mths_since_last_record": null,
+      "open_acc": 26.0,
+      "pub_rec": 0.0,
+      "revol_bal": 44978.0,
+      "revol_util": "46.2",
+      "total_acc": 45.0,
+      "application_type": "Individual",
+      "mort_acc": 3.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 0
+    },
+    "scorecard_score": 560.070243098205,
+    "scorecard_pd": 0.07390727589582936,
+    "scorecard_reasons": [
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 9.99
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 6.73
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 5.29
+      },
+      {
+        "feature": "installment_to_income",
+        "reason": "High monthly payment relative to monthly income",
+        "points_lost": 4.69
+      }
+    ],
+    "challenger_pd": 0.0785979152507637,
+    "challenger_score": 558.148234413226,
+    "challenger_reasons": [
+      {
+        "feature": "open_acc",
+        "reason": "Number of open credit accounts",
+        "points_lost": 11.75
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 5.02
+      },
+      {
+        "feature": "inq_last_6mths",
+        "reason": "Recent credit inquiries in past 6 months",
+        "points_lost": 1.92
+      },
+      {
+        "feature": "installment",
+        "reason": "Monthly installment burden",
+        "points_lost": 1.12
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "84101433",
+      "loan_amnt": 12000.0,
+      "term": " 36 months",
+      "int_rate": "10.99",
+      "installment": 392.81,
+      "grade": "B",
+      "sub_grade": "B4",
+      "emp_length": "10+ years",
+      "home_ownership": "MORTGAGE",
+      "annual_inc": 115000.0,
+      "verification_status": "Source Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "home_improvement",
+      "addr_state": "TX",
+      "dti": 10.32,
+      "delinq_2yrs": 4.0,
+      "earliest_cr_line": "May-2007",
+      "fico_range_low": 710.0,
+      "fico_range_high": 714.0,
+      "inq_last_6mths": 0.0,
+      "mths_since_last_delinq": 16.0,
+      "mths_since_last_record": null,
+      "open_acc": 7.0,
+      "pub_rec": 0.0,
+      "revol_bal": 3181.0,
+      "revol_util": "26.5",
+      "total_acc": 19.0,
+      "application_type": "Individual",
+      "mort_acc": 1.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 0
+    },
+    "scorecard_score": 571.5225466860138,
+    "scorecard_pd": 0.050928102121183094,
+    "scorecard_reasons": [
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 4.65
+      },
+      {
+        "feature": "mort_acc",
+        "reason": "Absence or low count of mortgage accounts",
+        "points_lost": 3.73
+      },
+      {
+        "feature": "credit_history_months",
+        "reason": "Short credit history length",
+        "points_lost": 3.19
+      },
+      {
+        "feature": "installment_to_income",
+        "reason": "High monthly payment relative to monthly income",
+        "points_lost": 2.12
+      }
+    ],
+    "challenger_pd": 0.0868909623973683,
+    "challenger_score": 554.9930584810727,
+    "challenger_reasons": [
+      {
+        "feature": "revol_bal",
+        "reason": "High total revolving balance",
+        "points_lost": 8.42
+      },
+      {
+        "feature": "mths_since_last_delinq",
+        "reason": "Recent delinquency history",
+        "points_lost": 4.71
+      },
+      {
+        "feature": "credit_history_months",
+        "reason": "Short credit history length",
+        "points_lost": 2.47
+      },
+      {
+        "feature": "delinq_2yrs",
+        "reason": "Recent delinquencies in past 2 years",
+        "points_lost": 2.45
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "83904318",
+      "loan_amnt": 8000.0,
+      "term": " 36 months",
+      "int_rate": "14.49",
+      "installment": 275.33,
+      "grade": "C",
+      "sub_grade": "C4",
+      "emp_length": "10+ years",
+      "home_ownership": "MORTGAGE",
+      "annual_inc": 75000.0,
+      "verification_status": "Source Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "car",
+      "addr_state": "OH",
+      "dti": 22.69,
+      "delinq_2yrs": 1.0,
+      "earliest_cr_line": "Mar-1991",
+      "fico_range_low": 680.0,
+      "fico_range_high": 684.0,
+      "inq_last_6mths": 1.0,
+      "mths_since_last_delinq": 23.0,
+      "mths_since_last_record": null,
+      "open_acc": 26.0,
+      "pub_rec": 0.0,
+      "revol_bal": 22472.0,
+      "revol_util": "31.6",
+      "total_acc": 68.0,
+      "application_type": "Individual",
+      "mort_acc": 2.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 0
+    },
+    "scorecard_score": 564.1319193195454,
+    "scorecard_pd": 0.06483180768725272,
+    "scorecard_reasons": [
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 8.19
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 6.8
+      },
+      {
+        "feature": "annual_inc",
+        "reason": "Lower annual income relative to obligations",
+        "points_lost": 4.76
+      },
+      {
+        "feature": "installment_to_income",
+        "reason": "High monthly payment relative to monthly income",
+        "points_lost": 2.12
+      }
+    ],
+    "challenger_pd": 0.0797620606839516,
+    "challenger_score": 557.6875231801313,
+    "challenger_reasons": [
+      {
+        "feature": "open_acc",
+        "reason": "Number of open credit accounts",
+        "points_lost": 11.47
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 3.42
+      },
+      {
+        "feature": "mths_since_last_delinq",
+        "reason": "Recent delinquency history",
+        "points_lost": 2.17
+      },
+      {
+        "feature": "inq_last_6mths",
+        "reason": "Recent credit inquiries in past 6 months",
+        "points_lost": 1.53
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "84044117",
+      "loan_amnt": 35000.0,
+      "term": " 36 months",
+      "int_rate": "23.99",
+      "installment": 1372.97,
+      "grade": "E",
+      "sub_grade": "E2",
+      "emp_length": "10+ years",
+      "home_ownership": "RENT",
+      "annual_inc": 180000.0,
+      "verification_status": "Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "debt_consolidation",
+      "addr_state": "WA",
+      "dti": 15.61,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Aug-2003",
+      "fico_range_low": 690.0,
+      "fico_range_high": 694.0,
+      "inq_last_6mths": 3.0,
+      "mths_since_last_delinq": null,
+      "mths_since_last_record": null,
+      "open_acc": 14.0,
+      "pub_rec": 0.0,
+      "revol_bal": 25635.0,
+      "revol_util": "67.1",
+      "total_acc": 29.0,
+      "application_type": "Individual",
+      "mort_acc": 1.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 0
+    },
+    "scorecard_score": 530.0905169441829,
+    "scorecard_pd": 0.18405010017479037,
+    "scorecard_reasons": [
+      {
+        "feature": "inq_last_6mths",
+        "reason": "Recent credit inquiries in past 6 months",
+        "points_lost": 14.9
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 13.33
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 6.73
+      },
+      {
+        "feature": "installment_to_income",
+        "reason": "High monthly payment relative to monthly income",
+        "points_lost": 6.34
+      }
+    ],
+    "challenger_pd": 0.18495221508858692,
+    "challenger_score": 529.9175175163721,
+    "challenger_reasons": [
+      {
+        "feature": "installment",
+        "reason": "Monthly installment burden",
+        "points_lost": 14.92
+      },
+      {
+        "feature": "inq_last_6mths",
+        "reason": "Recent credit inquiries in past 6 months",
+        "points_lost": 10.21
+      },
+      {
+        "feature": "open_acc",
+        "reason": "Number of open credit accounts",
+        "points_lost": 3.89
+      },
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 3.69
+      }
+    ]
+  },
+  {
+    "input": {
+      "id": "83789554",
+      "loan_amnt": 4800.0,
+      "term": " 36 months",
+      "int_rate": "13.49",
+      "installment": 162.87,
+      "grade": "C",
+      "sub_grade": "C2",
+      "emp_length": "2 years",
+      "home_ownership": "RENT",
+      "annual_inc": 111000.0,
+      "verification_status": "Verified",
+      "issue_d": "Jun-2016",
+      "loan_status": "Fully Paid",
+      "purpose": "debt_consolidation",
+      "addr_state": "OR",
+      "dti": 26.63,
+      "delinq_2yrs": 0.0,
+      "earliest_cr_line": "Sep-2003",
+      "fico_range_low": 700.0,
+      "fico_range_high": 704.0,
+      "inq_last_6mths": 0.0,
+      "mths_since_last_delinq": null,
+      "mths_since_last_record": null,
+      "open_acc": 18.0,
+      "pub_rec": 0.0,
+      "revol_bal": 30946.0,
+      "revol_util": "74.6",
+      "total_acc": 41.0,
+      "application_type": "Individual",
+      "mort_acc": 0.0,
+      "pub_rec_bankruptcies": 0.0,
+      "bad": 0
+    },
+    "scorecard_score": 544.5278450049613,
+    "scorecard_pd": 0.12030928179455977,
+    "scorecard_reasons": [
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 13.33
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 10.98
+      },
+      {
+        "feature": "purpose",
+        "reason": "Loan purpose risk category",
+        "points_lost": 6.73
+      },
+      {
+        "feature": "home_ownership",
+        "reason": "Housing / home ownership status",
+        "points_lost": 6.17
+      }
+    ],
+    "challenger_pd": 0.08124020404493172,
+    "challenger_score": 557.111315382296,
+    "challenger_reasons": [
+      {
+        "feature": "revol_util",
+        "reason": "High utilization of revolving credit",
+        "points_lost": 7.37
+      },
+      {
+        "feature": "dti",
+        "reason": "High debt-to-income ratio",
+        "points_lost": 5.77
+      },
+      {
+        "feature": "open_acc",
+        "reason": "Number of open credit accounts",
+        "points_lost": 4.14
+      },
+      {
+        "feature": "home_ownership",
+        "reason": "Housing / home ownership status",
+        "points_lost": 3.11
+      }
+    ]
+  }
+]

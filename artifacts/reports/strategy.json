@@ -1,0 +1,163 @@
+{
+  "total_count": 232361,
+  "baseline_bad_rate": 0.198484,
+  "cutoffs": [
+    {
+      "target_approval_rate": 0.5,
+      "actual_approval_rate": 0.5,
+      "score_cutoff": 546.14,
+      "approved_count": 116181,
+      "rejected_count": 116180,
+      "bad_rate_approved": 0.135246,
+      "bad_rate_rejected": 0.261723,
+      "bads_avoided": 30407,
+      "bads_avoided_pct": 0.6593
+    },
+    {
+      "target_approval_rate": 0.6,
+      "actual_approval_rate": 0.6,
+      "score_cutoff": 542.56,
+      "approved_count": 139417,
+      "rejected_count": 92944,
+      "bad_rate_approved": 0.146302,
+      "bad_rate_rejected": 0.276758,
+      "bads_avoided": 25723,
+      "bads_avoided_pct": 0.5577
+    },
+    {
+      "target_approval_rate": 0.7,
+      "actual_approval_rate": 0.7,
+      "score_cutoff": 538.7,
+      "approved_count": 162654,
+      "rejected_count": 69707,
+      "bad_rate_approved": 0.157279,
+      "bad_rate_rejected": 0.294633,
+      "bads_avoided": 20538,
+      "bads_avoided_pct": 0.4453
+    },
+    {
+      "target_approval_rate": 0.8,
+      "actual_approval_rate": 0.8,
+      "score_cutoff": 534.16,
+      "approved_count": 185889,
+      "rejected_count": 46472,
+      "bad_rate_approved": 0.169192,
+      "bad_rate_rejected": 0.315652,
+      "bads_avoided": 14669,
+      "bads_avoided_pct": 0.3181
+    },
+    {
+      "target_approval_rate": 0.9,
+      "actual_approval_rate": 0.9,
+      "score_cutoff": 527.97,
+      "approved_count": 209130,
+      "rejected_count": 23231,
+      "bad_rate_approved": 0.181834,
+      "bad_rate_rejected": 0.348371,
+      "bads_avoided": 8093,
+      "bads_avoided_pct": 0.1755
+    }
+  ],
+  "score_bands": [
+    {
+      "band": "Band 1",
+      "min_score": 487.8,
+      "max_score": 528.0,
+      "count": 23237,
+      "share_of_total": 0.1,
+      "bad_count": 8096,
+      "good_count": 15141,
+      "bad_rate": 0.34841
+    },
+    {
+      "band": "Band 2",
+      "min_score": 528.0,
+      "max_score": 534.2,
+      "count": 23236,
+      "share_of_total": 0.1,
+      "bad_count": 6573,
+      "good_count": 16663,
+      "bad_rate": 0.28288
+    },
+    {
+      "band": "Band 3",
+      "min_score": 534.2,
+      "max_score": 538.7,
+      "count": 23236,
+      "share_of_total": 0.1,
+      "bad_count": 5869,
+      "good_count": 17367,
+      "bad_rate": 0.252582
+    },
+    {
+      "band": "Band 4",
+      "min_score": 538.7,
+      "max_score": 542.6,
+      "count": 23236,
+      "share_of_total": 0.1,
+      "bad_count": 5185,
+      "good_count": 18051,
+      "bad_rate": 0.223145
+    },
+    {
+      "band": "Band 5",
+      "min_score": 542.6,
+      "max_score": 546.1,
+      "count": 23236,
+      "share_of_total": 0.1,
+      "bad_count": 4684,
+      "good_count": 18552,
+      "bad_rate": 0.201584
+    },
+    {
+      "band": "Band 6",
+      "min_score": 546.1,
+      "max_score": 549.7,
+      "count": 23236,
+      "share_of_total": 0.1,
+      "bad_count": 4175,
+      "good_count": 19061,
+      "bad_rate": 0.179678
+    },
+    {
+      "band": "Band 7",
+      "min_score": 549.7,
+      "max_score": 553.4,
+      "count": 23236,
+      "share_of_total": 0.1,
+      "bad_count": 3711,
+      "good_count": 19525,
+      "bad_rate": 0.159709
+    },
+    {
+      "band": "Band 8",
+      "min_score": 553.4,
+      "max_score": 557.6,
+      "count": 23236,
+      "share_of_total": 0.1,
+      "bad_count": 3263,
+      "good_count": 19973,
+      "bad_rate": 0.140429
+    },
+    {
+      "band": "Band 9",
+      "min_score": 557.6,
+      "max_score": 563.2,
+      "count": 23236,
+      "share_of_total": 0.1,
+      "bad_count": 2686,
+      "good_count": 20550,
+      "bad_rate": 0.115596
+    },
+    {
+      "band": "Band 10",
+      "min_score": 563.2,
+      "max_score": 586.7,
+      "count": 23236,
+      "share_of_total": 0.1,
+      "bad_count": 1878,
+      "good_count": 21358,
+      "bad_rate": 0.080823
+    }
+  ]
+}
